@@ -35161,19 +35161,19 @@
     },
     "2026-12-11": {
       "regime": {
-        "label": "Risk-off",
-        "score": 43,
-        "guidance": "시장 전체 위험회피가 우세합니다. 매수형 섹터 신호를 한 단계 보수적으로 해석합니다.",
+        "label": "Neutral",
+        "score": 47,
+        "guidance": "시장 방향성이 혼재합니다. 섹터별 추세·신뢰도를 함께 확인합니다.",
         "metrics": {
-          "spy_vs_ma50_pct": -6.05,
-          "spy_vs_ma200_pct": -3.87,
-          "trend_score": 28,
-          "breadth_score": 63.9,
-          "environment_score": 56,
-          "vix": 26.17,
-          "vix_risk_on_score": 28,
-          "vix_trend": "공포 급등 ↑",
-          "vix_term_structure": "평탄 · 경계",
+          "spy_vs_ma50_pct": -5.6,
+          "spy_vs_ma200_pct": -3.41,
+          "trend_score": 31,
+          "breadth_score": 63.5,
+          "environment_score": 55,
+          "vix": 23.25,
+          "vix_risk_on_score": 49,
+          "vix_trend": "불안 확대 ↑",
+          "vix_term_structure": "Contango · 정상",
           "vix_divergence": "명확한 Risk-off · 주가↓ VIX↑"
         }
       },
@@ -35181,8 +35181,8 @@
         {
           "name": "반도체/AI 하드웨어",
           "status": "약화",
-          "score": 29,
-          "raw_score": 28,
+          "score": 28,
+          "raw_score": 26,
           "action": "추가매수 보류",
           "etfs": [
             "SMH",
@@ -35194,17 +35194,17 @@
             "grade": "C"
           },
           "trend": {
-            "avg3": 31.3,
-            "avg5": 31.4,
-            "delta_3d": -12.0,
-            "peak_drop_5d": -12.0,
+            "avg3": 30.7,
+            "avg5": 31.0,
+            "delta_3d": -14.0,
+            "peak_drop_5d": -14.0,
             "label": "↓ 급격한 약화",
             "series": [
               35.0,
               28.0,
               40.0,
               26.0,
-              28.0
+              26.0
             ]
           },
           "buy_signal_days": 0,
@@ -35213,7 +35213,7 @@
           "factors": {
             "momentum": 11,
             "relative_strength": 18,
-            "volume": 17,
+            "volume": 21,
             "breadth": 64,
             "macro": 55
           }
@@ -35253,7 +35253,7 @@
           "factors": {
             "momentum": 36,
             "relative_strength": 57,
-            "volume": 26,
+            "volume": 25,
             "breadth": 64,
             "macro": 55
           }
@@ -35261,8 +35261,8 @@
         {
           "name": "산업재",
           "status": "중립",
-          "score": 44,
-          "raw_score": 43,
+          "score": 45,
+          "raw_score": 44,
           "action": "관찰",
           "etfs": [
             "XLI"
@@ -35273,17 +35273,17 @@
             "grade": "B"
           },
           "trend": {
-            "avg3": 46.3,
-            "avg5": 48.6,
-            "delta_3d": -9.0,
-            "peak_drop_5d": -11.0,
+            "avg3": 46.7,
+            "avg5": 48.8,
+            "delta_3d": -8.0,
+            "peak_drop_5d": -10.0,
             "label": "↓ 급격한 약화",
             "series": [
               54.0,
               50.0,
               52.0,
               44.0,
-              43.0
+              44.0
             ]
           },
           "buy_signal_days": 0,
@@ -35292,7 +35292,7 @@
           "factors": {
             "momentum": 25,
             "relative_strength": 50,
-            "volume": 44,
+            "volume": 47,
             "breadth": 64,
             "macro": 55
           }
@@ -35306,7 +35306,7 @@
           "etfs": [
             "XLB"
           ],
-          "rank": 4,
+          "rank": 5,
           "confidence": {
             "score": 69,
             "grade": "B"
@@ -35331,7 +35331,7 @@
           "factors": {
             "momentum": 26,
             "relative_strength": 52,
-            "volume": 53,
+            "volume": 58,
             "breadth": 64,
             "macro": 55
           }
@@ -35339,29 +35339,29 @@
         {
           "name": "에너지",
           "status": "중립",
-          "score": 48,
-          "raw_score": 47,
+          "score": 53,
+          "raw_score": 54,
           "action": "관찰",
           "etfs": [
             "XLE"
           ],
-          "rank": 5,
+          "rank": 3,
           "confidence": {
-            "score": 74,
+            "score": 75,
             "grade": "B"
           },
           "trend": {
-            "avg3": 49.0,
-            "avg5": 50.6,
-            "delta_3d": -2.0,
-            "peak_drop_5d": -7.0,
-            "label": "→ 유지",
+            "avg3": 51.3,
+            "avg5": 52.0,
+            "delta_3d": 5.0,
+            "peak_drop_5d": 0.0,
+            "label": "↗ 완만한 개선",
             "series": [
               54.0,
               52.0,
               49.0,
               51.0,
-              47.0
+              54.0
             ]
           },
           "buy_signal_days": 0,
@@ -35370,7 +35370,7 @@
           "factors": {
             "momentum": 40,
             "relative_strength": 64,
-            "volume": 32,
+            "volume": 53,
             "breadth": 64,
             "macro": 55
           }
@@ -35379,7 +35379,7 @@
           "name": "금융",
           "status": "중립",
           "score": 45,
-          "raw_score": 44,
+          "raw_score": 45,
           "action": "관찰",
           "etfs": [
             "XLF"
@@ -35390,17 +35390,17 @@
             "grade": "B"
           },
           "trend": {
-            "avg3": 45.3,
-            "avg5": 46.8,
-            "delta_3d": -3.0,
-            "peak_drop_5d": -6.0,
-            "label": "↘ 약화",
+            "avg3": 45.7,
+            "avg5": 47.0,
+            "delta_3d": -2.0,
+            "peak_drop_5d": -5.0,
+            "label": "→ 유지",
             "series": [
               48.0,
               50.0,
               47.0,
               45.0,
-              44.0
+              45.0
             ]
           },
           "buy_signal_days": 0,
@@ -35409,7 +35409,7 @@
           "factors": {
             "momentum": 26,
             "relative_strength": 55,
-            "volume": 37,
+            "volume": 42,
             "breadth": 64,
             "macro": 55
           }
@@ -35417,30 +35417,30 @@
         {
           "name": "금/금광",
           "status": "중립",
-          "score": 55,
-          "raw_score": 54,
+          "score": 53,
+          "raw_score": 51,
           "action": "관찰",
           "etfs": [
             "GLD",
             "GDX"
           ],
-          "rank": 1,
+          "rank": 2,
           "confidence": {
             "score": 74,
             "grade": "B"
           },
           "trend": {
-            "avg3": 56.3,
-            "avg5": 57.6,
-            "delta_3d": -8.0,
-            "peak_drop_5d": -8.0,
+            "avg3": 55.3,
+            "avg5": 57.0,
+            "delta_3d": -11.0,
+            "peak_drop_5d": -11.0,
             "label": "↓ 급격한 약화",
             "series": [
               61.0,
               58.0,
               62.0,
               53.0,
-              54.0
+              51.0
             ]
           },
           "buy_signal_days": 0,
@@ -35449,7 +35449,7 @@
           "factors": {
             "momentum": 37,
             "relative_strength": 60,
-            "volume": 47,
+            "volume": 39,
             "breadth": 64,
             "macro": 65
           }
@@ -35488,7 +35488,7 @@
           "factors": {
             "momentum": 24,
             "relative_strength": 46,
-            "volume": 25,
+            "volume": 30,
             "breadth": 64,
             "macro": 55
           }
@@ -35502,7 +35502,7 @@
           "etfs": [
             "XLP"
           ],
-          "rank": 3,
+          "rank": 4,
           "confidence": {
             "score": 72,
             "grade": "B"
@@ -35527,7 +35527,7 @@
           "factors": {
             "momentum": 38,
             "relative_strength": 64,
-            "volume": 30,
+            "volume": 33,
             "breadth": 64,
             "macro": 65
           }
@@ -35541,7 +35541,7 @@
           "etfs": [
             "VNQ"
           ],
-          "rank": 2,
+          "rank": 1,
           "confidence": {
             "score": 75,
             "grade": "B"
@@ -35566,7 +35566,7 @@
           "factors": {
             "momentum": 39,
             "relative_strength": 65,
-            "volume": 47,
+            "volume": 48,
             "breadth": 64,
             "macro": 55
           }
@@ -36898,7 +36898,7 @@
         "return_5d_pct": -11.57,
         "return_10d_pct": -13.04,
         "return_20d_pct": null,
-        "max_drawdown_20d_pct": null
+        "max_drawdown_20d_pct": -20.94
       }
     },
     {
