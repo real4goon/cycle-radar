@@ -36821,10 +36821,10 @@
         "score": 42,
         "guidance": "시장 전체 위험회피가 우세합니다. 매수형 섹터 신호를 한 단계 보수적으로 해석합니다.",
         "metrics": {
-          "spy_vs_ma50_pct": -6.26,
-          "spy_vs_ma200_pct": -4.9,
+          "spy_vs_ma50_pct": -6.29,
+          "spy_vs_ma200_pct": -4.93,
           "trend_score": 25,
-          "breadth_score": 50.2,
+          "breadth_score": 49.7,
           "environment_score": 53,
           "vix": 23.77,
           "vix_risk_on_score": 49,
@@ -36917,8 +36917,8 @@
         {
           "name": "산업재",
           "status": "중립",
-          "score": 46,
-          "raw_score": 45,
+          "score": 45,
+          "raw_score": 44,
           "action": "관찰",
           "etfs": [
             "XLI"
@@ -36929,17 +36929,17 @@
             "grade": "C"
           },
           "trend": {
-            "avg3": 47.3,
-            "avg5": 46.4,
-            "delta_3d": -3.0,
-            "peak_drop_5d": -4.0,
+            "avg3": 47.0,
+            "avg5": 46.2,
+            "delta_3d": -4.0,
+            "peak_drop_5d": -5.0,
             "label": "↘ 약화",
             "series": [
               44.0,
               46.0,
               48.0,
               49.0,
-              45.0
+              44.0
             ]
           },
           "buy_signal_days": 0,
@@ -37183,7 +37183,7 @@
           "factors": {
             "momentum": 24,
             "relative_strength": 51,
-            "volume": 33,
+            "volume": 34,
             "breadth": 50,
             "macro": 65
           }
@@ -37192,7 +37192,7 @@
           "name": "리츠",
           "status": "중립",
           "score": 49,
-          "raw_score": 48,
+          "raw_score": 49,
           "action": "관찰",
           "etfs": [
             "VNQ"
@@ -37203,17 +37203,17 @@
             "grade": "B"
           },
           "trend": {
-            "avg3": 49.3,
-            "avg5": 50.2,
-            "delta_3d": -3.0,
-            "peak_drop_5d": -5.0,
-            "label": "↘ 약화",
+            "avg3": 49.7,
+            "avg5": 50.4,
+            "delta_3d": -2.0,
+            "peak_drop_5d": -4.0,
+            "label": "→ 유지",
             "series": [
               53.0,
               50.0,
               51.0,
               49.0,
-              48.0
+              49.0
             ]
           },
           "buy_signal_days": 0,
