@@ -1,12 +1,12 @@
 {
-  "updated_at_kst": "2026-12-18 07:59",
+  "updated_at_kst": "2026-12-18 11:01",
   "meta": {
-    "updated_at_iso": "2026-12-18T07:59:36+09:00",
-    "updated_at_utc_iso": "2026-12-17T22:59:36+00:00",
-    "updated_at_kst": "2026-12-18 07:59",
-    "updated_at_et": "2026-12-17 17:59",
-    "market_session": "afterhours",
-    "perspective": "미국장 애프터마켓 관점",
+    "updated_at_iso": "2026-12-18T11:01:48+09:00",
+    "updated_at_utc_iso": "2026-12-18T02:01:48+00:00",
+    "updated_at_kst": "2026-12-18 11:01",
+    "updated_at_et": "2026-12-17 21:01",
+    "market_session": "closed",
+    "perspective": "미국장 마감 후 최종 데이터 관점",
     "update_policy": "서버: 미국 거래일 기준 KST 17:00~익일 09:00, 30분 간격 · 프리마켓 시작부터 정규장·애프터마켓까지 수집 · 화면: 5분마다 새 데이터 자동 확인 · GitHub Actions는 지연 가능",
     "cautions": [
       "수집 시점과 미국장 세션을 먼저 확인하세요.",
@@ -34,23 +34,11 @@
     {
       "name": "나스닥 선물",
       "symbol": "NQ=F",
-      "value": "27,545.25",
-      "change_pct": 4.94,
-      "change_text": "+4.94%",
-      "change_direction": 4.9383,
+      "value": "27,428.75",
+      "change_pct": 4.49,
+      "change_text": "+4.49%",
+      "change_direction": 4.4945,
       "spark": [
-        27385.0,
-        27338.5,
-        27351.25,
-        27355.5,
-        27441.25,
-        27486.25,
-        27531.5,
-        27526.0,
-        27514.0,
-        27523.25,
-        27552.75,
-        27576.75,
         27584.25,
         27618.25,
         27590.25,
@@ -66,7 +54,19 @@
         27586.0,
         27582.5,
         27532.5,
-        27545.25
+        27545.25,
+        27474.5,
+        27443.75,
+        27456.25,
+        27437.5,
+        27459.25,
+        27464.5,
+        27493.0,
+        27506.5,
+        27421.75,
+        27418.0,
+        27428.75,
+        27428.75
       ],
       "sources": [
         {
@@ -84,23 +84,11 @@
     {
       "name": "S&P500 선물",
       "symbol": "ES=F",
-      "value": "7,247.50",
-      "change_pct": 3.95,
-      "change_text": "+3.95%",
-      "change_direction": 3.9478,
+      "value": "7,227.75",
+      "change_pct": 3.66,
+      "change_text": "+3.66%",
+      "change_direction": 3.6645,
       "spark": [
-        7200.0,
-        7193.0,
-        7197.0,
-        7195.75,
-        7211.5,
-        7218.5,
-        7231.0,
-        7231.5,
-        7227.25,
-        7229.0,
-        7236.5,
-        7241.5,
         7245.75,
         7252.25,
         7242.25,
@@ -116,7 +104,19 @@
         7257.25,
         7258.75,
         7250.75,
-        7247.5
+        7247.5,
+        7238.0,
+        7232.25,
+        7233.75,
+        7228.0,
+        7233.5,
+        7237.25,
+        7239.0,
+        7240.0,
+        7227.25,
+        7223.5,
+        7228.25,
+        7227.5
       ],
       "sources": [
         {
@@ -183,23 +183,11 @@
     {
       "name": "WTI 원유",
       "symbol": "CL=F",
-      "value": "80.64",
-      "change_pct": 2.94,
-      "change_text": "+2.94%",
-      "change_direction": 2.9359,
+      "value": "80.66",
+      "change_pct": 2.96,
+      "change_text": "+2.96%",
+      "change_direction": 2.9615,
       "spark": [
-        80.540001,
-        80.449997,
-        80.580002,
-        80.629997,
-        80.839996,
-        80.849998,
-        81.160004,
-        81.0,
-        80.919998,
-        80.760002,
-        80.57,
-        80.779999,
         80.690002,
         80.610001,
         80.540001,
@@ -215,7 +203,19 @@
         80.650002,
         80.639999,
         80.589996,
-        80.639999
+        80.639999,
+        80.489998,
+        80.400002,
+        80.440002,
+        80.449997,
+        80.550003,
+        80.529999,
+        80.589996,
+        80.620003,
+        80.360001,
+        80.410004,
+        80.720001,
+        80.660004
       ],
       "sources": [
         {
@@ -282,17 +282,11 @@
     {
       "name": "DXY",
       "symbol": "DX-Y.NYB",
-      "value": "106.06",
-      "change_pct": -0.53,
-      "change_text": "-0.53%",
-      "change_direction": -0.529,
+      "value": "105.95",
+      "change_pct": -0.63,
+      "change_text": "-0.63%",
+      "change_direction": -0.6265,
       "spark": [
-        106.223999,
-        106.177002,
-        106.176003,
-        106.18,
-        106.150002,
-        106.175003,
         106.183998,
         106.155998,
         106.182999,
@@ -314,7 +308,13 @@
         106.083,
         106.051003,
         106.055,
-        106.056
+        106.058998,
+        106.030998,
+        105.987,
+        105.944,
+        105.953003,
+        105.953003,
+        105.954002
       ],
       "sources": [
         {
@@ -332,39 +332,20 @@
     {
       "name": "비트코인",
       "symbol": "BTC-USD",
-      "value": "45,659",
-      "change_pct": 3.8,
-      "change_text": "+3.80%",
-      "change_direction": 3.7979,
+      "value": "45,176",
+      "change_pct": 2.7,
+      "change_text": "+2.70%",
+      "change_direction": 2.6998,
       "spark": [
-        45493.988281,
-        45566.578125,
-        45621.550781,
-        45722.460938,
-        46080.671875,
-        46170.429688,
-        46143.128906,
-        46230.0,
-        46407.929688,
-        46160.109375,
-        46032.828125,
-        46151.71875,
-        46129.929688,
-        45881.851562,
-        45920.0,
-        45840.589844,
-        45842.75,
-        46013.738281,
-        46087.308594,
-        46062.039062,
-        45958.460938,
-        45952.199219,
-        45859.328125,
-        45927.519531,
-        45775.761719,
-        45572.078125,
-        45725.539062,
-        45659.160156
+        45240.871094,
+        45275.53125,
+        45135.75,
+        45196.761719,
+        45165.0,
+        45326.441406,
+        45292.308594,
+        45171.238281,
+        45169.5
       ],
       "sources": [
         {
@@ -382,39 +363,20 @@
     {
       "name": "달러/원",
       "symbol": "KRW=X",
-      "value": "1,339.9",
-      "change_pct": -0.08,
-      "change_text": "-0.08%",
-      "change_direction": -0.0753,
+      "value": "1,338.9",
+      "change_pct": -1.06,
+      "change_text": "-1.06%",
+      "change_direction": -1.0582,
       "spark": [
-        1343.800049,
-        1344.130005,
-        1343.579956,
-        1343.140015,
-        1342.910034,
-        1343.170044,
-        1342.449951,
-        1341.25,
-        1341.670044,
-        1341.449951,
-        1341.449951,
-        1341.400024,
-        1341.040039,
-        1341.640015,
-        1340.410034,
-        1340.530029,
-        1340.160034,
-        1340.170044,
-        1340.319946,
-        1339.550049,
-        1339.630005,
-        1339.449951,
-        1339.439941,
-        1339.829956,
-        1339.939941,
-        1339.959961,
-        1339.849976,
-        1339.880005
+        1336.380005,
+        1337.400024,
+        1338.079956,
+        1338.060059,
+        1338.680054,
+        1341.880005,
+        1341.390015,
+        1339.579956,
+        1338.880005
       ],
       "sources": [
         {
@@ -439,23 +401,23 @@
     },
     "market_regime": {
       "label": "Neutral",
-      "score": 52,
+      "score": 51,
       "guidance": "시장 방향성이 혼재합니다. 섹터별 추세·신뢰도를 함께 확인합니다.",
       "metrics": {
-        "spy_vs_ma50_pct": -3.49,
-        "spy_vs_ma200_pct": -2.28,
-        "trend_score": 41,
-        "breadth_score": 43.3,
+        "spy_vs_ma50_pct": -3.77,
+        "spy_vs_ma200_pct": -2.33,
+        "trend_score": 40,
+        "breadth_score": 45.4,
         "environment_score": 60,
         "vix": 20.38,
-        "vix_risk_on_score": 71,
+        "vix_risk_on_score": 69,
         "vix_trend": "빠른 안정 ↓",
         "vix_term_structure": "Contango · 정상",
-        "vix_divergence": "건강한 Risk-on · 주가↑ VIX↓"
+        "vix_divergence": "매도압력 완화 가능 · 주가↓ VIX↓"
       }
     },
     "reasons": [
-      "시장 레짐 · Neutral 52점",
+      "시장 레짐 · Neutral 51점",
       "고용 · 실업률 4.0% · 3개월 -0.1%p",
       "물가 · CPI YoY 3.73% · 이전 4.08%",
       "금리 · 10년물 4.971% · 당일 +7.6bp",
@@ -546,7 +508,7 @@
     {
       "name": "유동성",
       "state": "개선",
-      "summary": "DXY 당일 -0.53%",
+      "summary": "DXY 당일 -0.63%",
       "investment_grade": "우호",
       "investment_score": 80,
       "investment_hint": "달러 약세는 글로벌 위험자산·원자재 유동성에 상대적으로 우호.",
@@ -567,9 +529,9 @@
       "name": "위험선호",
       "state": "강함",
       "summary": "VIX 20.4 · 빠른 안정 ↓ · 5일 -22.3% · Contango · 정상",
-      "investment_grade": "우호",
-      "investment_score": 71,
-      "investment_hint": "건강한 Risk-on · 주가↑ VIX↓ · VIX 위험선호 점수 71/100. 절대 수준보다 방향과 기간구조를 함께 봅니다.",
+      "investment_grade": "중립",
+      "investment_score": 69,
+      "investment_hint": "매도압력 완화 가능 · 주가↓ VIX↓ · VIX 위험선호 점수 69/100. 절대 수준보다 방향과 기간구조를 함께 봅니다.",
       "sources": [
         {
           "label": "Cboe VIX",
@@ -586,27 +548,27 @@
   ],
   "timing": {
     "low_buy": {
-      "score": 50,
+      "score": 51,
       "label": "보통",
-      "note": "SPY 고점 대비 -8.0% · RSI 47.1",
+      "note": "SPY 고점 대비 -8.0% · RSI 46.2",
       "components": {
         "fear_greed_inverse": 68.0,
-        "drawdown": 49.9,
-        "rsi": 50.9,
+        "drawdown": 50.2,
+        "rsi": 52.6,
         "vix": 36.5,
         "breadth_stress": 30.0
       }
     },
     "reversal": {
-      "score": 60,
-      "label": "개선",
-      "note": "SPY 5일 +1.9% · 20일선 대비 -0.1%",
+      "score": 50,
+      "label": "대기",
+      "note": "SPY 5일 -1.1% · 20일선 대비 -0.4%",
       "components": {
-        "momentum_5d": 64.3,
-        "ma20_recovery": 54.5,
+        "momentum_5d": 37.7,
+        "ma20_recovery": 51.9,
         "vix_stabilization": 78.0,
-        "breadth_confirmation": 32.0,
-        "volume_confirmation": 64.7
+        "breadth_confirmation": 35.5,
+        "volume_confirmation": 44.7
       }
     },
     "fear_greed": {
@@ -617,7 +579,7 @@
       "previous_close": 22.5714285714286,
       "previous_1_week": 24.4857142857143,
       "previous_1_month": 25.9505791505792,
-      "timestamp": "2026-12-17T22:40:01+00:00",
+      "timestamp": "2026-12-17T23:59:52+00:00",
       "source": "CNN",
       "source_url": "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2026-12-17",
       "fallback": false,
@@ -625,18 +587,18 @@
       "note": "CNN 직접 수집 · 1주 전 24.4857142857143 · 낮을수록 공포"
     },
     "metrics": {
-      "spy_drawdown_pct": 7.97,
-      "spy_rsi14": 47.06,
-      "spy_5d_pct": 1.91,
-      "spy_vs_ma20_pct": -0.06,
+      "spy_drawdown_pct": 8.04,
+      "spy_rsi14": 46.2,
+      "spy_5d_pct": -1.14,
+      "spy_vs_ma20_pct": -0.36,
       "vix": 20.38,
       "vix_5d_pct": -22.3,
       "vix3m": 22.01,
       "vix_vix3m_ratio": 0.926,
       "vix_term_structure": "Contango · 정상",
-      "vix_divergence": "건강한 Risk-on · 주가↑ VIX↓",
-      "rsp_vs_spy_20d_pctp": 0.45,
-      "rsp_vs_spy_5d_pctp": -1.8
+      "vix_divergence": "매도압력 완화 가능 · 주가↓ VIX↓",
+      "rsp_vs_spy_20d_pctp": 0.72,
+      "rsp_vs_spy_5d_pctp": -1.45
     },
     "summary": "가격 매력과 반전 신호가 엇갈리는 중간 구간입니다.",
     "action": "신호 확인 대기",
@@ -664,24 +626,26 @@
     ],
     "source_as_of": {
       "vix": "2026-12-17T15:15:00-06:00",
-      "spy_rsi14": "2026-12-17T05:00:00+00:00"
+      "spy_rsi14": "2026-12-16T05:00:00+00:00"
     },
     "intersection": {
-      "valid": true,
+      "valid": false,
       "count": 0,
       "active": false,
       "values": [
         32.0,
         20.38,
-        47.06
+        46.2
       ],
       "checks": [
         false,
         false,
         false
       ],
-      "reasons": [],
-      "evaluated_at": "2026-12-17T23:00:24.448969+00:00",
+      "reasons": [
+        "spy_rsi14 원자료 시각 누락 또는 36시간 초과"
+      ],
+      "evaluated_at": "2026-12-18T02:02:42.723052+00:00",
       "source_max_age_hours": 36,
       "dashboard_max_age_hours": 2
     }
@@ -695,17 +659,17 @@
     "level_label": "불안 증가",
     "trend_label": "빠른 안정 ↓",
     "term_structure": "Contango · 정상",
-    "divergence": "건강한 Risk-on · 주가↑ VIX↓",
-    "spy_5d_pct": 2.22,
-    "risk_on_score": 71
+    "divergence": "매도압력 완화 가능 · 주가↓ VIX↓",
+    "spy_5d_pct": -3.95,
+    "risk_on_score": 69
   },
   "breadth": {
-    "score": 43.3,
+    "score": 45.4,
     "metrics": {
-      "RSP_vs_SPY_5d": -1.8,
-      "RSP_vs_SPY_20d": 0.45,
-      "QQQE_vs_QQQ_5d": -1.32,
-      "QQQE_vs_QQQ_20d": 1.31
+      "RSP_vs_SPY_5d": -1.45,
+      "RSP_vs_SPY_20d": 0.72,
+      "QQQE_vs_QQQ_5d": -1.06,
+      "QQQE_vs_QQQ_20d": 1.22
     },
     "note": "RSP/SPY + QQQE/QQQ 동일가중 대비 시총가중 상대강도 프록시"
   },
@@ -774,7 +738,7 @@
   "event_risk": {
     "active": true,
     "penalty": 10,
-    "label": "FOMC 회의 (금리결정) 20.0시간 전",
+    "label": "FOMC 회의 (금리결정) 17.0시간 전",
     "event": {
       "name": "FOMC 회의 (금리결정)",
       "date_kst": "12/19 (토)",
@@ -817,47 +781,47 @@
           "url": "https://www.bloomberg.com/quote/SMH:US"
         }
       ],
-      "status": "초기 관심",
-      "score": 62,
-      "base_score": 71,
-      "action": "소액 진입 검토",
-      "reason": "애프터마켓 최신가 확인 · 5일 +13.3% · 20일 +1.9% · SPY 대비 5일 +11.0%p / 20일 +3.4%p · 상대강도 변화 +7.6%p · 거래량 1.00배 · 변동성조정 5일 z +1.01 · Breadth 43점 · 애프터마켓 -1.94% · SPY 대비 -1.64%p · 보정 -2.7점",
+      "status": "중립",
+      "score": 48,
+      "base_score": 49,
+      "action": "관찰",
+      "reason": "장외 마지막 최신가 확인 · 5일 -0.8% · 20일 -6.0% · SPY 대비 5일 +3.1%p / 20일 -1.1%p · 상대강도 변화 +4.2%p · 거래량 1.00배 · 변동성조정 5일 z -0.06 · Breadth 45점",
       "factors": {
-        "momentum": 82,
-        "relative_strength": 86,
-        "volume": 60,
-        "breadth": 43,
+        "momentum": 43,
+        "relative_strength": 58,
+        "volume": 50,
+        "breadth": 45,
         "macro": 45
       },
       "metrics": {
-        "return_5d_pct": 13.25,
-        "return_20d_pct": 1.9,
-        "rs_vs_spy_5d_pctp": 11.03,
-        "rs_vs_spy_20d_pctp": 3.42,
-        "rs_acceleration_pctp": 7.61,
+        "return_5d_pct": -0.8,
+        "return_20d_pct": -6.04,
+        "rs_vs_spy_5d_pctp": 3.15,
+        "rs_vs_spy_20d_pctp": -1.09,
+        "rs_acceleration_pctp": 4.24,
         "volume_expansion_ratio": 1.0,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": -1.94,
-        "extended_vs_spy_pctp": -1.64,
-        "extended_score_adjustment": -2.7,
-        "regular_base_score": 71,
-        "regular_close": 468.279999,
-        "latest_price": 459.2,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 49,
+        "regular_close": 432.290009,
+        "latest_price": 458.5,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 5.888,
-        "volatility_z5": 1.01,
-        "volatility_z20": 0.07,
-        "distance_ma20_pct": 7.33,
-        "distance_20d_high_pct": -0.19,
+        "history_points": 126,
+        "daily_volatility_pct": 5.573,
+        "volatility_z5": -0.06,
+        "volatility_z20": -0.24,
+        "distance_ma20_pct": -0.82,
+        "distance_20d_high_pct": -7.86,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 3.62,
-        "gap_hold_ratio": 2.3,
-        "corr20_spy": 0.918,
-        "corr60_spy": 0.883,
-        "corr_change": 0.035,
+        "gap_pct": null,
+        "gap_hold_ratio": null,
+        "corr20_spy": 0.91,
+        "corr60_spy": 0.872,
+        "corr_change": 0.037,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -866,33 +830,33 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 100,
-        "sector_participation_positive_pct": 100.0,
+        "sector_participation_score": 84,
+        "sector_participation_positive_pct": 66.7,
         "sector_participation_outperform_pct": 100.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 68,
+      "raw_score": 49,
       "trend": {
-        "avg3": 53.3,
-        "avg5": 48.2,
-        "delta_3d": 25.0,
+        "avg3": 47.0,
+        "avg5": 44.4,
+        "delta_3d": 6.0,
         "peak_drop_5d": 0.0,
-        "label": "↑ 빠른 개선",
+        "label": "↗ 완만한 개선",
         "series": [
           39.0,
           42.0,
           43.0,
           49.0,
-          68.0
+          49.0
         ]
       },
-      "signal_days": 1,
-      "buy_signal_days": 1,
-      "stage_days": 1,
-      "signal_story": "🟡 오늘 신규 관심",
+      "signal_days": 2,
+      "buy_signal_days": 0,
+      "stage_days": 2,
+      "signal_story": "현재 판단 2일째 유지",
       "confidence": {
-        "score": 73,
+        "score": 70,
         "grade": "B"
       },
       "data_quality": {
@@ -901,25 +865,25 @@
         "flags": []
       },
       "participation": {
-        "score": 100,
-        "positive_pct": 100.0,
+        "score": 84,
+        "positive_pct": 66.7,
         "outperform_pct": 100.0,
-        "avg_rs5_pctp": 12.44,
+        "avg_rs5_pctp": 4.66,
         "members": [
           {
             "symbol": "SMH",
-            "return_5d_pct": 13.25,
-            "rs5_pctp": 11.03
+            "return_5d_pct": -0.8,
+            "rs5_pctp": 3.15
           },
           {
             "symbol": "SOXX",
-            "return_5d_pct": 15.74,
-            "rs5_pctp": 13.52
+            "return_5d_pct": 1.11,
+            "rs5_pctp": 5.05
           },
           {
             "symbol": "XSD",
-            "return_5d_pct": 14.98,
-            "rs5_pctp": 12.76
+            "return_5d_pct": 1.84,
+            "rs5_pctp": 5.79
           }
         ],
         "failures": []
@@ -928,8 +892,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 1,
-      "rank_change": 2
+      "rank": 3,
+      "rank_change": 0
     },
     {
       "name": "바이오/헬스케어",
@@ -960,46 +924,46 @@
         }
       ],
       "status": "중립",
-      "score": 57,
-      "base_score": 59,
+      "score": 52,
+      "base_score": 52,
       "action": "관찰",
-      "reason": "애프터마켓 최신가 확인 · 5일 +2.6% · 20일 +10.7% · SPY 대비 5일 +0.4%p / 20일 +12.2%p · 상대강도 변화 -11.8%p · 거래량 0.94배 · 변동성조정 5일 z +0.49 · Breadth 43점 · 애프터마켓 -0.03% · SPY 대비 +0.28%p · 보정 +0.2점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -2.5% · 20일 +7.7% · SPY 대비 5일 +1.4%p / 20일 +12.7%p · 상대강도 변화 -11.2%p · 거래량 0.94배 · 변동성조정 5일 z -0.48 · Breadth 45점",
       "factors": {
-        "momentum": 69,
-        "relative_strength": 63,
-        "volume": 56,
-        "breadth": 43,
+        "momentum": 51,
+        "relative_strength": 67,
+        "volume": 36,
+        "breadth": 45,
         "macro": 45
       },
       "metrics": {
-        "return_5d_pct": 2.58,
-        "return_20d_pct": 10.67,
-        "rs_vs_spy_5d_pctp": 0.36,
-        "rs_vs_spy_20d_pctp": 12.19,
-        "rs_acceleration_pctp": -11.83,
+        "return_5d_pct": -2.5,
+        "return_20d_pct": 7.72,
+        "rs_vs_spy_5d_pctp": 1.44,
+        "rs_vs_spy_20d_pctp": 12.68,
+        "rs_acceleration_pctp": -11.24,
         "volume_expansion_ratio": 0.94,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": -0.03,
-        "extended_vs_spy_pctp": 0.28,
-        "extended_score_adjustment": 0.2,
-        "regular_base_score": 59,
-        "regular_close": 160.520004,
-        "latest_price": 160.478,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 52,
+        "regular_close": 156.5,
+        "latest_price": 160.35,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 2.361,
-        "volatility_z5": 0.49,
-        "volatility_z20": 1.01,
-        "distance_ma20_pct": 2.31,
-        "distance_20d_high_pct": -2.49,
+        "history_points": 126,
+        "daily_volatility_pct": 2.316,
+        "volatility_z5": -0.48,
+        "volatility_z20": 0.75,
+        "distance_ma20_pct": 0.25,
+        "distance_20d_high_pct": -4.93,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 1.79,
-        "gap_hold_ratio": 1.44,
-        "corr20_spy": 0.62,
-        "corr60_spy": 0.631,
-        "corr_change": -0.011,
+        "gap_pct": null,
+        "gap_hold_ratio": null,
+        "corr20_spy": 0.601,
+        "corr60_spy": 0.618,
+        "corr_change": -0.017,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1008,25 +972,25 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 48,
-        "sector_participation_positive_pct": 66.7,
-        "sector_participation_outperform_pct": 33.3,
+        "sector_participation_score": 38,
+        "sector_participation_positive_pct": 0.0,
+        "sector_participation_outperform_pct": 66.7,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 59,
+      "raw_score": 52,
       "trend": {
-        "avg3": 53.7,
-        "avg5": 51.2,
-        "delta_3d": 9.0,
+        "avg3": 51.3,
+        "avg5": 49.8,
+        "delta_3d": 2.0,
         "peak_drop_5d": 0.0,
-        "label": "↑ 빠른 개선",
+        "label": "→ 유지",
         "series": [
           46.0,
           49.0,
           50.0,
           52.0,
-          59.0
+          52.0
         ]
       },
       "signal_days": 9,
@@ -1034,7 +998,7 @@
       "stage_days": 9,
       "signal_story": "현재 판단 9일째 유지",
       "confidence": {
-        "score": 63,
+        "score": 60,
         "grade": "C"
       },
       "data_quality": {
@@ -1043,25 +1007,25 @@
         "flags": []
       },
       "participation": {
-        "score": 48,
-        "positive_pct": 66.7,
-        "outperform_pct": 33.3,
-        "avg_rs5_pctp": -1.27,
+        "score": 38,
+        "positive_pct": 0.0,
+        "outperform_pct": 66.7,
+        "avg_rs5_pctp": 0.66,
         "members": [
           {
             "symbol": "XBI",
-            "return_5d_pct": 2.58,
-            "rs5_pctp": 0.36
+            "return_5d_pct": -2.5,
+            "rs5_pctp": 1.44
           },
           {
             "symbol": "IBB",
-            "return_5d_pct": 1.31,
-            "rs5_pctp": -0.91
+            "return_5d_pct": -3.29,
+            "rs5_pctp": 0.66
           },
           {
             "symbol": "XLV",
-            "return_5d_pct": -1.02,
-            "rs5_pctp": -3.25
+            "return_5d_pct": -4.06,
+            "rs5_pctp": -0.12
           }
         ],
         "failures": []
@@ -1070,8 +1034,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 2,
-      "rank_change": -1
+      "rank": 1,
+      "rank_change": 0
     },
     {
       "name": "산업재",
@@ -1101,46 +1065,46 @@
         }
       ],
       "status": "중립",
-      "score": 51,
-      "base_score": 52,
+      "score": 44,
+      "base_score": 43,
       "action": "관찰",
-      "reason": "애프터마켓 최신가 확인 · 5일 +0.7% · 20일 -0.6% · SPY 대비 5일 -1.5%p / 20일 +0.9%p · 상대강도 변화 -2.4%p · 거래량 1.01배 · 변동성조정 5일 z +0.17 · Breadth 43점 · 애프터마켓 -0.09% · SPY 대비 +0.22%p · 보정 +0.1점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -5.0% · 20일 -2.8% · SPY 대비 5일 -1.1%p / 20일 +2.1%p · 상대강도 변화 -3.2%p · 거래량 1.01배 · 변동성조정 5일 z -1.24 · Breadth 45점",
       "factors": {
-        "momentum": 52,
-        "relative_strength": 46,
-        "volume": 60,
-        "breadth": 43,
+        "momentum": 30,
+        "relative_strength": 49,
+        "volume": 40,
+        "breadth": 45,
         "macro": 60
       },
       "metrics": {
-        "return_5d_pct": 0.73,
-        "return_20d_pct": -0.62,
-        "rs_vs_spy_5d_pctp": -1.5,
-        "rs_vs_spy_20d_pctp": 0.9,
-        "rs_acceleration_pctp": -2.39,
+        "return_5d_pct": -5.02,
+        "return_20d_pct": -2.81,
+        "rs_vs_spy_5d_pctp": -1.07,
+        "rs_vs_spy_20d_pctp": 2.14,
+        "rs_acceleration_pctp": -3.22,
         "volume_expansion_ratio": 1.01,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": -0.09,
-        "extended_vs_spy_pctp": 0.22,
-        "extended_score_adjustment": 0.1,
-        "regular_base_score": 52,
-        "regular_close": 163.639999,
-        "latest_price": 163.5,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 43,
+        "regular_close": 160.119995,
+        "latest_price": 162.96,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 1.879,
-        "volatility_z5": 0.17,
-        "volatility_z20": -0.07,
-        "distance_ma20_pct": -0.66,
-        "distance_20d_high_pct": -5.03,
+        "history_points": 126,
+        "daily_volatility_pct": 1.806,
+        "volatility_z5": -1.24,
+        "volatility_z20": -0.35,
+        "distance_ma20_pct": -2.82,
+        "distance_20d_high_pct": -7.07,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 0.69,
+        "gap_pct": null,
         "gap_hold_ratio": null,
-        "corr20_spy": 0.929,
-        "corr60_spy": 0.853,
-        "corr_change": 0.076,
+        "corr20_spy": 0.93,
+        "corr60_spy": 0.849,
+        "corr_change": 0.082,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1149,25 +1113,25 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 34,
-        "sector_participation_positive_pct": 66.7,
+        "sector_participation_score": 8,
+        "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 0.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 52,
+      "raw_score": 43,
       "trend": {
-        "avg3": 48.3,
-        "avg5": 47.8,
-        "delta_3d": 3.0,
-        "peak_drop_5d": 0.0,
-        "label": "↗ 완만한 개선",
+        "avg3": 45.3,
+        "avg5": 46.0,
+        "delta_3d": -6.0,
+        "peak_drop_5d": -6.0,
+        "label": "↘ 약화",
         "series": [
           46.0,
           48.0,
           49.0,
           44.0,
-          52.0
+          43.0
         ]
       },
       "signal_days": 10,
@@ -1175,7 +1139,7 @@
       "stage_days": 10,
       "signal_story": "현재 판단 10일째 유지",
       "confidence": {
-        "score": 61,
+        "score": 53,
         "grade": "C"
       },
       "data_quality": {
@@ -1184,25 +1148,25 @@
         "flags": []
       },
       "participation": {
-        "score": 34,
-        "positive_pct": 66.7,
+        "score": 8,
+        "positive_pct": 0.0,
         "outperform_pct": 0.0,
-        "avg_rs5_pctp": -1.91,
+        "avg_rs5_pctp": -1.32,
         "members": [
           {
             "symbol": "XLI",
-            "return_5d_pct": 0.73,
-            "rs5_pctp": -1.5
+            "return_5d_pct": -5.02,
+            "rs5_pctp": -1.07
           },
           {
             "symbol": "PAVE",
-            "return_5d_pct": 1.33,
-            "rs5_pctp": -0.89
+            "return_5d_pct": -5.67,
+            "rs5_pctp": -1.72
           },
           {
             "symbol": "ITA",
-            "return_5d_pct": -1.13,
-            "rs5_pctp": -3.36
+            "return_5d_pct": -5.11,
+            "rs5_pctp": -1.17
           }
         ],
         "failures": []
@@ -1242,46 +1206,46 @@
         }
       ],
       "status": "약화",
-      "score": 40,
-      "base_score": 40,
+      "score": 37,
+      "base_score": 36,
       "action": "추가매수 보류",
-      "reason": "애프터마켓 최신가 확인 · 5일 -2.6% · 20일 -3.9% · SPY 대비 5일 -4.8%p / 20일 -2.4%p · 상대강도 변화 -2.4%p · 거래량 0.99배 · 변동성조정 5일 z -0.65 · Breadth 43점 · 애프터마켓 -0.00% · SPY 대비 +0.30%p · 보정 +0.2점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -7.4% · 20일 -5.7% · SPY 대비 5일 -3.5%p / 20일 -0.7%p · 상대강도 변화 -2.7%p · 거래량 0.99배 · 변동성조정 5일 z -1.91 · Breadth 45점",
       "factors": {
-        "momentum": 37,
-        "relative_strength": 33,
+        "momentum": 18,
+        "relative_strength": 39,
         "volume": 39,
-        "breadth": 43,
+        "breadth": 45,
         "macro": 60
       },
       "metrics": {
-        "return_5d_pct": -2.57,
-        "return_20d_pct": -3.94,
-        "rs_vs_spy_5d_pctp": -4.8,
-        "rs_vs_spy_20d_pctp": -2.43,
-        "rs_acceleration_pctp": -2.37,
+        "return_5d_pct": -7.42,
+        "return_20d_pct": -5.7,
+        "rs_vs_spy_5d_pctp": -3.47,
+        "rs_vs_spy_20d_pctp": -0.75,
+        "rs_acceleration_pctp": -2.72,
         "volume_expansion_ratio": 0.99,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": -0.0,
-        "extended_vs_spy_pctp": 0.3,
-        "extended_score_adjustment": 0.2,
-        "regular_base_score": 40,
-        "regular_close": 48.470001,
-        "latest_price": 48.47,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 36,
+        "regular_close": 47.939999,
+        "latest_price": 48.52,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 1.762,
-        "volatility_z5": -0.65,
-        "volatility_z20": -0.5,
-        "distance_ma20_pct": -3.91,
-        "distance_20d_high_pct": -7.83,
+        "history_points": 126,
+        "daily_volatility_pct": 1.739,
+        "volatility_z5": -1.91,
+        "volatility_z20": -0.73,
+        "distance_ma20_pct": -5.15,
+        "distance_20d_high_pct": -8.84,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 0.23,
+        "gap_pct": null,
         "gap_hold_ratio": null,
-        "corr20_spy": 0.749,
-        "corr60_spy": 0.67,
-        "corr_change": 0.079,
+        "corr20_spy": 0.754,
+        "corr60_spy": 0.674,
+        "corr_change": 0.08,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1294,21 +1258,21 @@
         "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 0.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 40,
+      "raw_score": 36,
       "trend": {
-        "avg3": 40.3,
-        "avg5": 41.8,
-        "delta_3d": -3.0,
-        "peak_drop_5d": -4.0,
+        "avg3": 39.0,
+        "avg5": 41.0,
+        "delta_3d": -7.0,
+        "peak_drop_5d": -8.0,
         "label": "↘ 약화",
         "series": [
           44.0,
           44.0,
           43.0,
           38.0,
-          40.0
+          36.0
         ]
       },
       "signal_days": 2,
@@ -1328,22 +1292,22 @@
         "score": 4,
         "positive_pct": 0.0,
         "outperform_pct": 0.0,
-        "avg_rs5_pctp": -3.92,
+        "avg_rs5_pctp": -3.56,
         "members": [
           {
             "symbol": "XLB",
-            "return_5d_pct": -2.57,
-            "rs5_pctp": -4.8
+            "return_5d_pct": -7.42,
+            "rs5_pctp": -3.47
           },
           {
             "symbol": "VAW",
-            "return_5d_pct": -2.05,
-            "rs5_pctp": -4.27
+            "return_5d_pct": -7.49,
+            "rs5_pctp": -3.54
           },
           {
             "symbol": "PICK",
-            "return_5d_pct": -0.46,
-            "rs5_pctp": -2.68
+            "return_5d_pct": -7.6,
+            "rs5_pctp": -3.66
           }
         ],
         "failures": []
@@ -1352,8 +1316,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 8,
-      "rank_change": 1
+      "rank": 9,
+      "rank_change": 0
     },
     {
       "name": "에너지",
@@ -1383,46 +1347,46 @@
         }
       ],
       "status": "약화",
-      "score": 40,
-      "base_score": 40,
+      "score": 36,
+      "base_score": 35,
       "action": "추가매수 보류",
-      "reason": "애프터마켓 최신가 확인 · 5일 -5.0% · 20일 -4.2% · SPY 대비 5일 -7.2%p / 20일 -2.7%p · 상대강도 변화 -4.5%p · 거래량 1.44배 · 변동성조정 5일 z -1.40 · Breadth 43점 · 애프터마켓 +0.43% · SPY 대비 +0.73%p · 보정 +0.9점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -9.0% · 20일 -9.7% · SPY 대비 5일 -5.0%p / 20일 -4.8%p · 상대강도 변화 -0.2%p · 거래량 1.44배 · 변동성조정 5일 z -2.51 · Breadth 45점",
       "factors": {
-        "momentum": 27,
-        "relative_strength": 26,
+        "momentum": 6,
+        "relative_strength": 30,
         "volume": 71,
-        "breadth": 43,
+        "breadth": 45,
         "macro": 60
       },
       "metrics": {
-        "return_5d_pct": -5.02,
-        "return_20d_pct": -4.24,
-        "rs_vs_spy_5d_pctp": -7.24,
-        "rs_vs_spy_20d_pctp": -2.73,
-        "rs_acceleration_pctp": -4.51,
+        "return_5d_pct": -8.96,
+        "return_20d_pct": -9.74,
+        "rs_vs_spy_5d_pctp": -5.02,
+        "rs_vs_spy_20d_pctp": -4.78,
+        "rs_acceleration_pctp": -0.23,
         "volume_expansion_ratio": 1.44,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": 0.43,
-        "extended_vs_spy_pctp": 0.73,
-        "extended_score_adjustment": 0.9,
-        "regular_base_score": 40,
-        "regular_close": 58.689999,
-        "latest_price": 58.94,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 35,
+        "regular_close": 57.189999,
+        "latest_price": 58.91,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 1.601,
-        "volatility_z5": -1.4,
-        "volatility_z20": -0.59,
-        "distance_ma20_pct": -3.68,
-        "distance_20d_high_pct": -7.78,
+        "history_points": 126,
+        "daily_volatility_pct": 1.596,
+        "volatility_z5": -2.51,
+        "volatility_z20": -1.36,
+        "distance_ma20_pct": -6.34,
+        "distance_20d_high_pct": -10.14,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 1.26,
-        "gap_hold_ratio": 2.08,
-        "corr20_spy": 0.317,
-        "corr60_spy": 0.174,
-        "corr_change": 0.143,
+        "gap_pct": null,
+        "gap_hold_ratio": null,
+        "corr20_spy": 0.164,
+        "corr60_spy": 0.11,
+        "corr_change": 0.054,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1435,21 +1399,21 @@
         "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 0.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 41,
+      "raw_score": 35,
       "trend": {
-        "avg3": 38.3,
-        "avg5": 37.6,
-        "delta_3d": 2.0,
-        "peak_drop_5d": 0.0,
-        "label": "→ 유지",
+        "avg3": 36.3,
+        "avg5": 36.4,
+        "delta_3d": -4.0,
+        "peak_drop_5d": -4.0,
+        "label": "↘ 약화",
         "series": [
           37.0,
           36.0,
           39.0,
           35.0,
-          41.0
+          35.0
         ]
       },
       "signal_days": 5,
@@ -1469,22 +1433,22 @@
         "score": 0,
         "positive_pct": 0.0,
         "outperform_pct": 0.0,
-        "avg_rs5_pctp": -7.04,
+        "avg_rs5_pctp": -6.04,
         "members": [
           {
             "symbol": "XLE",
-            "return_5d_pct": -5.02,
-            "rs5_pctp": -7.24
+            "return_5d_pct": -8.96,
+            "rs5_pctp": -5.02
           },
           {
             "symbol": "XOP",
-            "return_5d_pct": -6.05,
-            "rs5_pctp": -8.28
+            "return_5d_pct": -10.12,
+            "rs5_pctp": -6.18
           },
           {
             "symbol": "OIH",
-            "return_5d_pct": -3.37,
-            "rs5_pctp": -5.59
+            "return_5d_pct": -10.86,
+            "rs5_pctp": -6.92
           }
         ],
         "failures": []
@@ -1493,8 +1457,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 9,
-      "rank_change": 1
+      "rank": 10,
+      "rank_change": 0
     },
     {
       "name": "금융",
@@ -1523,47 +1487,47 @@
           "url": "https://www.bloomberg.com/quote/XLF:US"
         }
       ],
-      "status": "중립",
-      "score": 47,
-      "base_score": 48,
-      "action": "관찰",
-      "reason": "애프터마켓 최신가 확인 · 5일 -0.8% · 20일 -3.8% · SPY 대비 5일 -3.0%p / 20일 -2.3%p · 상대강도 변화 -0.7%p · 거래량 1.34배 · 변동성조정 5일 z -0.27 · Breadth 43점 · 애프터마켓 +0.11% · SPY 대비 +0.41%p · 보정 +0.4점",
+      "status": "약화",
+      "score": 41,
+      "base_score": 41,
+      "action": "추가매수 보류",
+      "reason": "장외 마지막 최신가 확인 · 5일 -5.4% · 20일 -6.8% · SPY 대비 5일 -1.4%p / 20일 -1.9%p · 상대강도 변화 +0.4%p · 거래량 1.34배 · 변동성조정 5일 z -2.09 · Breadth 45점",
       "factors": {
-        "momentum": 42,
-        "relative_strength": 39,
-        "volume": 74,
-        "breadth": 43,
+        "momentum": 17,
+        "relative_strength": 44,
+        "volume": 64,
+        "breadth": 45,
         "macro": 60
       },
       "metrics": {
-        "return_5d_pct": -0.77,
-        "return_20d_pct": -3.85,
-        "rs_vs_spy_5d_pctp": -2.99,
-        "rs_vs_spy_20d_pctp": -2.33,
-        "rs_acceleration_pctp": -0.66,
+        "return_5d_pct": -5.39,
+        "return_20d_pct": -6.83,
+        "rs_vs_spy_5d_pctp": -1.45,
+        "rs_vs_spy_20d_pctp": -1.88,
+        "rs_acceleration_pctp": 0.43,
         "volume_expansion_ratio": 1.34,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": 0.11,
-        "extended_vs_spy_pctp": 0.41,
-        "extended_score_adjustment": 0.4,
-        "regular_base_score": 48,
-        "regular_close": 54.25,
-        "latest_price": 54.31,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 41,
+        "regular_close": 53.169998,
+        "latest_price": 54.3,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 1.252,
-        "volatility_z5": -0.27,
-        "volatility_z20": -0.69,
-        "distance_ma20_pct": -2.36,
-        "distance_20d_high_pct": -5.17,
+        "history_points": 126,
+        "daily_volatility_pct": 1.153,
+        "volatility_z5": -2.09,
+        "volatility_z20": -1.33,
+        "distance_ma20_pct": -4.49,
+        "distance_20d_high_pct": -7.06,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 0.36,
+        "gap_pct": null,
         "gap_hold_ratio": null,
-        "corr20_spy": 0.851,
-        "corr60_spy": 0.695,
-        "corr_change": 0.156,
+        "corr20_spy": 0.81,
+        "corr60_spy": 0.675,
+        "corr_change": 0.135,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1572,34 +1536,34 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 2,
+        "sector_participation_score": 6,
         "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 0.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 49,
+      "raw_score": 41,
       "trend": {
-        "avg3": 44.3,
-        "avg5": 43.0,
-        "delta_3d": 7.0,
-        "peak_drop_5d": 0.0,
-        "label": "↗ 완만한 개선",
+        "avg3": 41.7,
+        "avg5": 41.4,
+        "delta_3d": -1.0,
+        "peak_drop_5d": -1.0,
+        "label": "→ 유지",
         "series": [
           42.0,
           40.0,
           42.0,
           42.0,
-          49.0
+          41.0
         ]
       },
-      "signal_days": 1,
+      "signal_days": 4,
       "buy_signal_days": 0,
-      "stage_days": 1,
-      "signal_story": "오늘 판단 변경",
+      "stage_days": 4,
+      "signal_story": "현재 판단 4일째 유지",
       "confidence": {
-        "score": 46,
-        "grade": "D"
+        "score": 52,
+        "grade": "C"
       },
       "data_quality": {
         "score": 100,
@@ -1607,25 +1571,25 @@
         "flags": []
       },
       "participation": {
-        "score": 2,
+        "score": 6,
         "positive_pct": 0.0,
         "outperform_pct": 0.0,
-        "avg_rs5_pctp": -4.72,
+        "avg_rs5_pctp": -2.44,
         "members": [
           {
             "symbol": "XLF",
-            "return_5d_pct": -0.77,
-            "rs5_pctp": -2.99
+            "return_5d_pct": -5.39,
+            "rs5_pctp": -1.45
           },
           {
             "symbol": "KRE",
-            "return_5d_pct": -3.8,
-            "rs5_pctp": -6.02
+            "return_5d_pct": -7.08,
+            "rs5_pctp": -3.13
           },
           {
             "symbol": "KBE",
-            "return_5d_pct": -2.92,
-            "rs5_pctp": -5.14
+            "return_5d_pct": -6.7,
+            "rs5_pctp": -2.75
           }
         ],
         "failures": []
@@ -1666,46 +1630,46 @@
         }
       ],
       "status": "약화",
-      "score": 45,
-      "base_score": 46,
+      "score": 39,
+      "base_score": 38,
       "action": "추가매수 보류",
-      "reason": "애프터마켓 최신가 확인 · 5일 +0.3% · 20일 -0.6% · SPY 대비 5일 -1.9%p / 20일 +0.9%p · 상대강도 변화 -2.8%p · 거래량 0.63배 · 변동성조정 5일 z +0.07 · Breadth 43점 · 애프터마켓 -0.23% · SPY 대비 +0.07%p · 보정 -0.1점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -5.0% · 20일 -4.9% · SPY 대비 5일 -1.0%p / 20일 +0.0%p · 상대강도 변화 -1.1%p · 거래량 0.63배 · 변동성조정 5일 z -1.07 · Breadth 45점",
       "factors": {
-        "momentum": 50,
-        "relative_strength": 45,
-        "volume": 34,
-        "breadth": 43,
+        "momentum": 29,
+        "relative_strength": 47,
+        "volume": 14,
+        "breadth": 45,
         "macro": 55
       },
       "metrics": {
-        "return_5d_pct": 0.31,
-        "return_20d_pct": -0.59,
-        "rs_vs_spy_5d_pctp": -1.91,
-        "rs_vs_spy_20d_pctp": 0.93,
-        "rs_acceleration_pctp": -2.84,
+        "return_5d_pct": -5.0,
+        "return_20d_pct": -4.93,
+        "rs_vs_spy_5d_pctp": -1.05,
+        "rs_vs_spy_20d_pctp": 0.02,
+        "rs_acceleration_pctp": -1.07,
         "volume_expansion_ratio": 0.63,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": -0.23,
-        "extended_vs_spy_pctp": 0.07,
-        "extended_score_adjustment": -0.1,
-        "regular_base_score": 46,
-        "regular_close": 339.190002,
-        "latest_price": 338.4017,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 38,
+        "regular_close": 335.089996,
+        "latest_price": 338.8,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 1.997,
-        "volatility_z5": 0.07,
-        "volatility_z20": -0.07,
-        "distance_ma20_pct": 0.68,
-        "distance_20d_high_pct": -3.83,
+        "history_points": 126,
+        "daily_volatility_pct": 2.096,
+        "volatility_z5": -1.07,
+        "volatility_z20": -0.53,
+        "distance_ma20_pct": -0.56,
+        "distance_20d_high_pct": -5.0,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 0.19,
+        "gap_pct": null,
         "gap_hold_ratio": null,
-        "corr20_spy": 0.67,
-        "corr60_spy": 0.512,
-        "corr_change": 0.157,
+        "corr20_spy": 0.641,
+        "corr60_spy": 0.509,
+        "corr_change": 0.132,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1714,25 +1678,25 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 19,
-        "sector_participation_positive_pct": 33.3,
+        "sector_participation_score": 3,
+        "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 0.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 46,
+      "raw_score": 38,
       "trend": {
-        "avg3": 43.7,
-        "avg5": 45.2,
-        "delta_3d": 1.0,
-        "peak_drop_5d": -4.0,
-        "label": "→ 유지",
+        "avg3": 41.0,
+        "avg5": 43.6,
+        "delta_3d": -7.0,
+        "peak_drop_5d": -12.0,
+        "label": "↘ 약화",
         "series": [
           50.0,
           45.0,
           45.0,
           40.0,
-          46.0
+          38.0
         ]
       },
       "signal_days": 2,
@@ -1740,8 +1704,8 @@
       "stage_days": 2,
       "signal_story": "현재 판단 2일째 유지",
       "confidence": {
-        "score": 53,
-        "grade": "C"
+        "score": 49,
+        "grade": "D"
       },
       "data_quality": {
         "score": 100,
@@ -1749,25 +1713,25 @@
         "flags": []
       },
       "participation": {
-        "score": 19,
-        "positive_pct": 33.3,
+        "score": 3,
+        "positive_pct": 0.0,
         "outperform_pct": 0.0,
-        "avg_rs5_pctp": -2.95,
+        "avg_rs5_pctp": -4.65,
         "members": [
           {
             "symbol": "GLD",
-            "return_5d_pct": 0.31,
-            "rs5_pctp": -1.91
+            "return_5d_pct": -5.0,
+            "rs5_pctp": -1.05
           },
           {
             "symbol": "GDX",
-            "return_5d_pct": -1.57,
-            "rs5_pctp": -3.79
+            "return_5d_pct": -10.07,
+            "rs5_pctp": -6.13
           },
           {
             "symbol": "GDXJ",
-            "return_5d_pct": -0.92,
-            "rs5_pctp": -3.14
+            "return_5d_pct": -10.72,
+            "rs5_pctp": -6.78
           }
         ],
         "failures": []
@@ -1776,8 +1740,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 7,
-      "rank_change": 1
+      "rank": 8,
+      "rank_change": 0
     },
     {
       "name": "빅테크",
@@ -1807,46 +1771,46 @@
         }
       ],
       "status": "중립",
-      "score": 54,
-      "base_score": 57,
+      "score": 45,
+      "base_score": 44,
       "action": "관찰",
-      "reason": "애프터마켓 최신가 확인 · 5일 +5.5% · 20일 +1.2% · SPY 대비 5일 +3.3%p / 20일 +2.7%p · 상대강도 변화 +0.6%p · 거래량 0.79배 · 변동성조정 5일 z +0.89 · Breadth 43점 · 애프터마켓 -0.48% · SPY 대비 -0.18%p · 보정 -0.5점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -2.3% · 20일 -2.7% · SPY 대비 5일 +1.7%p / 20일 +2.2%p · 상대강도 변화 -0.6%p · 거래량 0.79배 · 변동성조정 5일 z -0.40 · Breadth 45점",
       "factors": {
-        "momentum": 67,
-        "relative_strength": 63,
-        "volume": 45,
-        "breadth": 43,
+        "momentum": 40,
+        "relative_strength": 57,
+        "volume": 25,
+        "breadth": 45,
         "macro": 45
       },
       "metrics": {
-        "return_5d_pct": 5.5,
-        "return_20d_pct": 1.2,
-        "rs_vs_spy_5d_pctp": 3.28,
-        "rs_vs_spy_20d_pctp": 2.72,
-        "rs_acceleration_pctp": 0.56,
+        "return_5d_pct": -2.29,
+        "return_20d_pct": -2.74,
+        "rs_vs_spy_5d_pctp": 1.66,
+        "rs_vs_spy_20d_pctp": 2.21,
+        "rs_acceleration_pctp": -0.56,
         "volume_expansion_ratio": 0.79,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": -0.48,
-        "extended_vs_spy_pctp": -0.18,
-        "extended_score_adjustment": -0.5,
-        "regular_base_score": 57,
-        "regular_close": 274.839996,
-        "latest_price": 273.51,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 44,
+        "regular_close": 263.01001,
+        "latest_price": 272.7562,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 2.757,
-        "volatility_z5": 0.89,
-        "volatility_z20": 0.1,
-        "distance_ma20_pct": 3.2,
-        "distance_20d_high_pct": -0.72,
+        "history_points": 126,
+        "daily_volatility_pct": 2.558,
+        "volatility_z5": -0.4,
+        "volatility_z20": -0.24,
+        "distance_ma20_pct": -1.18,
+        "distance_20d_high_pct": -4.99,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": 1.9,
-        "gap_hold_ratio": 2.37,
-        "corr20_spy": 0.978,
-        "corr60_spy": 0.961,
-        "corr_change": 0.017,
+        "gap_pct": null,
+        "gap_hold_ratio": null,
+        "corr20_spy": 0.973,
+        "corr60_spy": 0.958,
+        "corr_change": 0.015,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1855,25 +1819,25 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 95,
-        "sector_participation_positive_pct": 100.0,
+        "sector_participation_score": 52,
+        "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 100.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 56,
+      "raw_score": 44,
       "trend": {
-        "avg3": 50.0,
-        "avg5": 48.4,
-        "delta_3d": 8.0,
-        "peak_drop_5d": 0.0,
-        "label": "↑ 빠른 개선",
+        "avg3": 46.0,
+        "avg5": 46.0,
+        "delta_3d": -4.0,
+        "peak_drop_5d": -4.0,
+        "label": "↘ 약화",
         "series": [
           45.0,
           47.0,
           48.0,
           46.0,
-          56.0
+          44.0
         ]
       },
       "signal_days": 4,
@@ -1881,8 +1845,8 @@
       "stage_days": 4,
       "signal_story": "현재 판단 4일째 유지",
       "confidence": {
-        "score": 74,
-        "grade": "B"
+        "score": 62,
+        "grade": "C"
       },
       "data_quality": {
         "score": 100,
@@ -1890,25 +1854,25 @@
         "flags": []
       },
       "participation": {
-        "score": 95,
-        "positive_pct": 100.0,
+        "score": 52,
+        "positive_pct": 0.0,
         "outperform_pct": 100.0,
-        "avg_rs5_pctp": 3.23,
+        "avg_rs5_pctp": 1.19,
         "members": [
           {
             "symbol": "QQQM",
-            "return_5d_pct": 5.5,
-            "rs5_pctp": 3.28
+            "return_5d_pct": -2.29,
+            "rs5_pctp": 1.66
           },
           {
             "symbol": "XLK",
-            "return_5d_pct": 7.32,
-            "rs5_pctp": 5.09
+            "return_5d_pct": -2.69,
+            "rs5_pctp": 1.25
           },
           {
             "symbol": "IGV",
-            "return_5d_pct": 3.55,
-            "rs5_pctp": 1.33
+            "return_5d_pct": -3.29,
+            "rs5_pctp": 0.66
           }
         ],
         "failures": []
@@ -1917,8 +1881,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 3,
-      "rank_change": 1
+      "rank": 4,
+      "rank_change": 0
     },
     {
       "name": "필수소비재",
@@ -1948,46 +1912,46 @@
         }
       ],
       "status": "약화",
-      "score": 39,
-      "base_score": 37,
+      "score": 40,
+      "base_score": 39,
       "action": "추가매수 보류",
-      "reason": "애프터마켓 최신가 확인 · 5일 -2.1% · 20일 -3.5% · SPY 대비 5일 -4.3%p / 20일 -2.0%p · 상대강도 변화 -2.4%p · 거래량 0.80배 · 변동성조정 5일 z -1.01 · Breadth 43점 · 애프터마켓 +0.43% · SPY 대비 +0.73%p · 보정 +0.9점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -4.0% · 20일 -4.1% · SPY 대비 5일 -0.1%p / 20일 +0.9%p · 상대강도 변화 -0.9%p · 거래량 0.80배 · 변동성조정 5일 z -1.94 · Breadth 45점",
       "factors": {
-        "momentum": 34,
-        "relative_strength": 35,
+        "momentum": 24,
+        "relative_strength": 51,
         "volume": 26,
-        "breadth": 43,
+        "breadth": 45,
         "macro": 55
       },
       "metrics": {
-        "return_5d_pct": -2.1,
-        "return_20d_pct": -3.47,
-        "rs_vs_spy_5d_pctp": -4.33,
-        "rs_vs_spy_20d_pctp": -1.95,
-        "rs_acceleration_pctp": -2.37,
+        "return_5d_pct": -4.02,
+        "return_20d_pct": -4.09,
+        "rs_vs_spy_5d_pctp": -0.07,
+        "rs_vs_spy_20d_pctp": 0.87,
+        "rs_acceleration_pctp": -0.94,
         "volume_expansion_ratio": 0.8,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": 0.43,
-        "extended_vs_spy_pctp": 0.73,
-        "extended_score_adjustment": 0.9,
-        "regular_base_score": 37,
-        "regular_close": 88.019997,
-        "latest_price": 88.4,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 39,
+        "regular_close": 87.720001,
+        "latest_price": 88.375,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 0.932,
-        "volatility_z5": -1.01,
-        "volatility_z20": -0.83,
-        "distance_ma20_pct": -2.9,
-        "distance_20d_high_pct": -5.03,
+        "history_points": 126,
+        "daily_volatility_pct": 0.925,
+        "volatility_z5": -1.94,
+        "volatility_z20": -0.99,
+        "distance_ma20_pct": -3.4,
+        "distance_20d_high_pct": -5.35,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": -0.76,
+        "gap_pct": null,
         "gap_hold_ratio": null,
-        "corr20_spy": 0.108,
-        "corr60_spy": 0.05,
-        "corr_change": 0.058,
+        "corr20_spy": 0.06,
+        "corr60_spy": 0.047,
+        "corr_change": 0.013,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -1996,25 +1960,25 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 3,
+        "sector_participation_score": 10,
         "sector_participation_positive_pct": 0.0,
         "sector_participation_outperform_pct": 0.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 38,
+      "raw_score": 39,
       "trend": {
-        "avg3": 41.3,
-        "avg5": 42.2,
-        "delta_3d": -6.0,
-        "peak_drop_5d": -6.0,
+        "avg3": 41.7,
+        "avg5": 42.4,
+        "delta_3d": -5.0,
+        "peak_drop_5d": -5.0,
         "label": "↘ 약화",
         "series": [
           44.0,
           43.0,
           44.0,
           42.0,
-          38.0
+          39.0
         ]
       },
       "signal_days": 2,
@@ -2022,7 +1986,7 @@
       "stage_days": 2,
       "signal_story": "현재 판단 2일째 유지",
       "confidence": {
-        "score": 53,
+        "score": 51,
         "grade": "C"
       },
       "data_quality": {
@@ -2031,25 +1995,25 @@
         "flags": []
       },
       "participation": {
-        "score": 3,
+        "score": 10,
         "positive_pct": 0.0,
         "outperform_pct": 0.0,
-        "avg_rs5_pctp": -4.42,
+        "avg_rs5_pctp": -0.12,
         "members": [
           {
             "symbol": "XLP",
-            "return_5d_pct": -2.1,
-            "rs5_pctp": -4.33
+            "return_5d_pct": -4.02,
+            "rs5_pctp": -0.07
           },
           {
             "symbol": "VDC",
-            "return_5d_pct": -2.21,
-            "rs5_pctp": -4.44
+            "return_5d_pct": -4.08,
+            "rs5_pctp": -0.13
           },
           {
             "symbol": "FSTA",
-            "return_5d_pct": -2.27,
-            "rs5_pctp": -4.49
+            "return_5d_pct": -4.11,
+            "rs5_pctp": -0.16
           }
         ],
         "failures": []
@@ -2058,8 +2022,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 10,
-      "rank_change": -3
+      "rank": 7,
+      "rank_change": 0
     },
     {
       "name": "리츠",
@@ -2089,46 +2053,46 @@
         }
       ],
       "status": "중립",
-      "score": 51,
-      "base_score": 51,
+      "score": 49,
+      "base_score": 49,
       "action": "관찰",
-      "reason": "애프터마켓 최신가 확인 · 5일 +1.6% · 20일 +0.8% · SPY 대비 5일 -0.7%p / 20일 +2.3%p · 상대강도 변화 -2.9%p · 거래량 0.86배 · 변동성조정 5일 z +0.75 · Breadth 43점 · 애프터마켓 +0.09% · SPY 대비 +0.40%p · 보정 +0.4점",
+      "reason": "장외 마지막 최신가 확인 · 5일 -1.5% · 20일 -0.1% · SPY 대비 5일 +2.5%p / 20일 +4.9%p · 상대강도 변화 -2.5%p · 거래량 0.86배 · 변동성조정 5일 z -0.75 · Breadth 45점",
       "factors": {
-        "momentum": 59,
-        "relative_strength": 50,
-        "volume": 50,
-        "breadth": 43,
+        "momentum": 42,
+        "relative_strength": 62,
+        "volume": 40,
+        "breadth": 45,
         "macro": 45
       },
       "metrics": {
-        "return_5d_pct": 1.57,
-        "return_20d_pct": 0.77,
-        "rs_vs_spy_5d_pctp": -0.66,
-        "rs_vs_spy_20d_pctp": 2.28,
-        "rs_acceleration_pctp": -2.94,
+        "return_5d_pct": -1.5,
+        "return_20d_pct": -0.05,
+        "rs_vs_spy_5d_pctp": 2.45,
+        "rs_vs_spy_20d_pctp": 4.9,
+        "rs_acceleration_pctp": -2.45,
         "volume_expansion_ratio": 0.86,
-        "breadth_score": 43.3,
-        "session": "afterhours",
-        "extended_change_pct": 0.09,
-        "extended_vs_spy_pctp": 0.4,
-        "extended_score_adjustment": 0.4,
-        "regular_base_score": 51,
-        "regular_close": 95.910004,
+        "breadth_score": 45.4,
+        "session": "closed",
+        "extended_change_pct": 0.0,
+        "extended_vs_spy_pctp": 0.0,
+        "extended_score_adjustment": 0.0,
+        "regular_base_score": 49,
+        "regular_close": 94.839996,
         "latest_price": 96.0,
         "daily_bar_date": "2026-12-17",
-        "history_points": 127,
-        "daily_volatility_pct": 0.93,
-        "volatility_z5": 0.75,
-        "volatility_z20": 0.18,
-        "distance_ma20_pct": 0.84,
-        "distance_20d_high_pct": -0.76,
+        "history_points": 126,
+        "daily_volatility_pct": 0.897,
+        "volatility_z5": -0.75,
+        "volatility_z20": -0.01,
+        "distance_ma20_pct": -0.25,
+        "distance_20d_high_pct": -1.86,
         "overheat": false,
         "breakout_failure": false,
-        "gap_pct": -0.52,
+        "gap_pct": null,
         "gap_hold_ratio": null,
-        "corr20_spy": 0.615,
-        "corr60_spy": 0.47,
-        "corr_change": 0.145,
+        "corr20_spy": 0.57,
+        "corr60_spy": 0.455,
+        "corr_change": 0.115,
         "latest_quote_available": true,
         "factor_weights": {
           "momentum": 0.3,
@@ -2137,25 +2101,25 @@
           "breadth": 0.1,
           "macro": 0.15
         },
-        "sector_participation_score": 49,
-        "sector_participation_positive_pct": 100.0,
-        "sector_participation_outperform_pct": 0.0,
+        "sector_participation_score": 54,
+        "sector_participation_positive_pct": 0.0,
+        "sector_participation_outperform_pct": 100.0,
         "provisional": false,
-        "event_risk": "FOMC 회의 (금리결정) 20.0시간 전"
+        "event_risk": "FOMC 회의 (금리결정) 17.0시간 전"
       },
-      "raw_score": 52,
+      "raw_score": 49,
       "trend": {
-        "avg3": 50.0,
-        "avg5": 50.2,
-        "delta_3d": 3.0,
-        "peak_drop_5d": 0.0,
-        "label": "↗ 완만한 개선",
+        "avg3": 49.0,
+        "avg5": 49.6,
+        "delta_3d": 0.0,
+        "peak_drop_5d": -2.0,
+        "label": "→ 유지",
         "series": [
           50.0,
           51.0,
           49.0,
           49.0,
-          52.0
+          49.0
         ]
       },
       "signal_days": 15,
@@ -2163,8 +2127,8 @@
       "stage_days": 15,
       "signal_story": "현재 판단 15일째 유지",
       "confidence": {
-        "score": 64,
-        "grade": "C"
+        "score": 65,
+        "grade": "B"
       },
       "data_quality": {
         "score": 100,
@@ -2172,25 +2136,25 @@
         "flags": []
       },
       "participation": {
-        "score": 49,
-        "positive_pct": 100.0,
-        "outperform_pct": 0.0,
-        "avg_rs5_pctp": -0.58,
+        "score": 54,
+        "positive_pct": 0.0,
+        "outperform_pct": 100.0,
+        "avg_rs5_pctp": 2.77,
         "members": [
           {
             "symbol": "VNQ",
-            "return_5d_pct": 1.57,
-            "rs5_pctp": -0.66
+            "return_5d_pct": -1.5,
+            "rs5_pctp": 2.45
           },
           {
             "symbol": "XLRE",
-            "return_5d_pct": 1.94,
-            "rs5_pctp": -0.29
+            "return_5d_pct": -1.0,
+            "rs5_pctp": 2.95
           },
           {
             "symbol": "SCHH",
-            "return_5d_pct": 1.44,
-            "rs5_pctp": -0.79
+            "return_5d_pct": -1.03,
+            "rs5_pctp": 2.92
           }
         ],
         "failures": []
@@ -2199,8 +2163,8 @@
       "flags": [
         "주요 이벤트 임박"
       ],
-      "rank": 4,
-      "rank_change": -2
+      "rank": 2,
+      "rank_change": 0
     }
   ],
   "leverage_radar": {
@@ -2212,37 +2176,37 @@
         "label": "Broadcom 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 72,
+        "score": 70,
         "action": "추격 위험",
         "status": "선별",
-        "reason": "기초 AVGO 5일 +20.6% / 20일 +9.9% · SPY 대비 5일 +18.4%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 77% · 레버리지 20일 추적차 -5.9%p",
+        "reason": "기초 AVGO 5일 +14.0% / 20일 +5.6% · SPY 대비 5일 +18.0%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 73% · 레버리지 20일 추적차 -6.4%p",
         "flags": [
           "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
           "20일 복리/추적 손실 주의"
         ],
-        "price": 39.63,
-        "day_change_pct": 13.23,
-        "extended_change_pct": -2.77,
+        "price": 39.24,
+        "day_change_pct": 18.41,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 43.72,
-          "etf_20d_pct": 13.85,
-          "underlying_5d_pct": 20.58,
-          "underlying_20d_pct": 9.89,
-          "rs_5d_pctp": 18.35,
-          "rs_20d_pctp": 11.4,
-          "ma20_gap_pct": 17.78,
-          "underlying_vol20_ann_pct": 77.3,
-          "etf_vol20_ann_pct": 156.8,
-          "drawdown_20d_pct": 0.0,
-          "tracking_drag_20d_pctp": -5.92,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 32,
-          "session": "afterhours"
+          "etf_5d_pct": 28.61,
+          "etf_20d_pct": 4.76,
+          "underlying_5d_pct": 14.01,
+          "underlying_20d_pct": 5.59,
+          "rs_5d_pctp": 17.95,
+          "rs_20d_pctp": 10.54,
+          "ma20_gap_pct": 9.77,
+          "underlying_vol20_ann_pct": 73.4,
+          "etf_vol20_ann_pct": 147.9,
+          "drawdown_20d_pct": -2.23,
+          "tracking_drag_20d_pctp": -6.41,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 36,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2279,36 +2243,35 @@
         "label": "Memory ETF",
         "sector": "반도체/AI 하드웨어",
         "reference": true,
-        "score": 70,
-        "action": "기준자산 강세",
-        "status": "선별",
-        "reason": "기초 DRAM 5일 +12.1% / 20일 +13.4% · SPY 대비 5일 +9.8%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 119% · 레버리지 20일 추적차 +0.0%p",
+        "score": 59,
+        "action": "기준자산 관찰",
+        "status": "주의",
+        "reason": "기초 DRAM 5일 -1.6% / 20일 +6.3% · SPY 대비 5일 +2.3%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 117% · 레버리지 20일 추적차 +0.0%p",
         "flags": [
-          "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음"
         ],
-        "price": 42.29,
-        "day_change_pct": 2.15,
-        "extended_change_pct": -4.75,
+        "price": 42.3899,
+        "day_change_pct": 10.1,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 12.06,
-          "etf_20d_pct": 13.41,
-          "underlying_5d_pct": 12.06,
-          "underlying_20d_pct": 13.41,
-          "rs_5d_pctp": 9.84,
-          "rs_20d_pctp": 14.92,
-          "ma20_gap_pct": 11.37,
-          "underlying_vol20_ann_pct": 119.0,
-          "etf_vol20_ann_pct": 119.0,
-          "drawdown_20d_pct": -0.38,
+          "etf_5d_pct": -1.62,
+          "etf_20d_pct": 6.34,
+          "underlying_5d_pct": -1.62,
+          "underlying_20d_pct": 6.34,
+          "rs_5d_pctp": 2.33,
+          "rs_20d_pctp": 11.3,
+          "ma20_gap_pct": 4.53,
+          "underlying_vol20_ann_pct": 116.6,
+          "etf_vol20_ann_pct": 116.6,
+          "drawdown_20d_pct": -7.11,
           "tracking_drag_20d_pctp": 0.0,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 20,
-          "session": "afterhours"
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 34,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2340,37 +2303,36 @@
         "label": "Marvell 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 68,
-        "action": "추격 위험",
+        "score": 63,
+        "action": "반전 확인 대기",
         "status": "선별",
-        "reason": "기초 MRVL 5일 +21.7% / 20일 +21.4% · SPY 대비 5일 +19.5%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 112% · 레버리지 20일 추적차 -11.3%p",
+        "reason": "기초 MRVL 5일 +3.4% / 20일 +7.0% · SPY 대비 5일 +7.4%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 107% · 레버리지 20일 추적차 -10.3%p",
         "flags": [
-          "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
           "20일 복리/추적 손실 주의"
         ],
-        "price": 11.2187,
-        "day_change_pct": 15.42,
-        "extended_change_pct": -4.76,
+        "price": 11.27,
+        "day_change_pct": 31.51,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 44.36,
-          "etf_20d_pct": 31.47,
-          "underlying_5d_pct": 21.71,
-          "underlying_20d_pct": 21.4,
-          "rs_5d_pctp": 19.49,
-          "rs_20d_pctp": 22.91,
-          "ma20_gap_pct": 19.85,
-          "underlying_vol20_ann_pct": 112.4,
-          "etf_vol20_ann_pct": 222.6,
-          "drawdown_20d_pct": 0.0,
-          "tracking_drag_20d_pctp": -11.33,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 0,
-          "session": "afterhours"
+          "etf_5d_pct": 5.77,
+          "etf_20d_pct": 3.74,
+          "underlying_5d_pct": 3.42,
+          "underlying_20d_pct": 7.0,
+          "rs_5d_pctp": 7.37,
+          "rs_20d_pctp": 11.95,
+          "ma20_gap_pct": 9.11,
+          "underlying_vol20_ann_pct": 106.7,
+          "etf_vol20_ann_pct": 212.0,
+          "drawdown_20d_pct": -4.89,
+          "tracking_drag_20d_pctp": -10.26,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 13,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2407,37 +2369,37 @@
         "label": "Sandisk 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 66,
-        "action": "추격 위험",
-        "status": "선별",
-        "reason": "기초 SNDK 5일 +13.0% / 20일 -0.5% · SPY 대비 5일 +10.8%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 137% · 레버리지 20일 추적차 -14.4%p",
+        "score": 47,
+        "action": "관찰",
+        "status": "주의",
+        "reason": "기초 SNDK 5일 -1.5% / 20일 -7.7% · SPY 대비 5일 +2.4%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 136% · 레버리지 20일 추적차 -12.2%p",
         "flags": [
-          "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
-          "20일 복리/추적 손실 주의"
+          "20일 복리/추적 손실 주의",
+          "20일 고점 대비 큰 낙폭"
         ],
-        "price": 16.37,
-        "day_change_pct": -1.56,
-        "extended_change_pct": -10.79,
+        "price": 16.3118,
+        "day_change_pct": 21.1,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 25.6,
-          "etf_20d_pct": -15.36,
-          "underlying_5d_pct": 13.02,
-          "underlying_20d_pct": -0.49,
-          "rs_5d_pctp": 10.79,
-          "rs_20d_pctp": 1.02,
-          "ma20_gap_pct": 8.64,
-          "underlying_vol20_ann_pct": 136.8,
-          "etf_vol20_ann_pct": 266.6,
-          "drawdown_20d_pct": -15.05,
-          "tracking_drag_20d_pctp": -14.38,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
+          "etf_5d_pct": -5.89,
+          "etf_20d_pct": -27.57,
+          "underlying_5d_pct": -1.51,
+          "underlying_20d_pct": -7.67,
+          "rs_5d_pctp": 2.44,
+          "rs_20d_pctp": -2.72,
+          "ma20_gap_pct": 3.5,
+          "underlying_vol20_ann_pct": 136.1,
+          "etf_vol20_ann_pct": 264.8,
+          "drawdown_20d_pct": -23.29,
+          "tracking_drag_20d_pctp": -12.23,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
           "risk_control_score": 0,
-          "session": "afterhours"
+          "session": "closed"
         },
         "sources": [
           {
@@ -2474,37 +2436,37 @@
         "label": "TSMC 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 66,
-        "action": "추격 위험",
-        "status": "선별",
-        "reason": "기초 TSM 5일 +10.1% / 20일 -1.2% · SPY 대비 5일 +7.9%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 83% · 레버리지 20일 추적차 -7.3%p",
+        "score": 47,
+        "action": "관찰",
+        "status": "주의",
+        "reason": "기초 TSM 5일 -2.0% / 20일 -7.0% · SPY 대비 5일 +1.9%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 79% · 레버리지 20일 추적차 -5.9%p",
         "flags": [
-          "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
-          "20일 복리/추적 손실 주의"
+          "20일 복리/추적 손실 주의",
+          "20일 고점 대비 큰 낙폭"
         ],
-        "price": 38.82,
-        "day_change_pct": 10.0,
-        "extended_change_pct": -3.67,
+        "price": 39.0,
+        "day_change_pct": 21.46,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 19.73,
-          "etf_20d_pct": -9.74,
-          "underlying_5d_pct": 10.12,
-          "underlying_20d_pct": -1.22,
-          "rs_5d_pctp": 7.9,
-          "rs_20d_pctp": 0.29,
-          "ma20_gap_pct": 3.22,
-          "underlying_vol20_ann_pct": 82.8,
-          "etf_vol20_ann_pct": 164.2,
-          "drawdown_20d_pct": -14.17,
-          "tracking_drag_20d_pctp": -7.3,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 27,
-          "session": "afterhours"
+          "etf_5d_pct": -6.95,
+          "etf_20d_pct": -19.96,
+          "underlying_5d_pct": -2.05,
+          "underlying_20d_pct": -7.02,
+          "rs_5d_pctp": 1.9,
+          "rs_20d_pctp": -2.07,
+          "ma20_gap_pct": -3.69,
+          "underlying_vol20_ann_pct": 78.6,
+          "etf_vol20_ann_pct": 155.5,
+          "drawdown_20d_pct": -24.84,
+          "tracking_drag_20d_pctp": -5.92,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 44,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2541,37 +2503,37 @@
         "label": "Intel 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 69,
-        "action": "추격 위험",
-        "status": "선별",
-        "reason": "기초 INTC 5일 +10.0% / 20일 +7.2% · SPY 대비 5일 +7.7%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 102% · 레버리지 20일 추적차 -9.1%p",
+        "score": 41,
+        "action": "레버리지 보류",
+        "status": "위험",
+        "reason": "기초 INTC 5일 -6.8% / 20일 -2.8% · SPY 대비 5일 -2.8%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 97% · 레버리지 20일 추적차 -7.5%p",
         "flags": [
-          "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
-          "20일 복리/추적 손실 주의"
+          "20일 복리/추적 손실 주의",
+          "20일 고점 대비 큰 낙폭"
         ],
-        "price": 5.06,
-        "day_change_pct": 14.74,
-        "extended_change_pct": -3.44,
+        "price": 5.0501,
+        "day_change_pct": 24.08,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 19.09,
-          "etf_20d_pct": 5.22,
-          "underlying_5d_pct": 9.97,
-          "underlying_20d_pct": 7.17,
-          "rs_5d_pctp": 7.74,
-          "rs_20d_pctp": 8.68,
-          "ma20_gap_pct": 3.79,
-          "underlying_vol20_ann_pct": 101.8,
-          "etf_vol20_ann_pct": 202.6,
-          "drawdown_20d_pct": -16.56,
-          "tracking_drag_20d_pctp": -9.12,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 7,
-          "session": "afterhours"
+          "etf_5d_pct": -14.53,
+          "etf_20d_pct": -13.02,
+          "underlying_5d_pct": -6.78,
+          "underlying_20d_pct": -2.76,
+          "rs_5d_pctp": -2.83,
+          "rs_20d_pctp": 2.2,
+          "ma20_gap_pct": -4.63,
+          "underlying_vol20_ann_pct": 96.5,
+          "etf_vol20_ann_pct": 191.4,
+          "drawdown_20d_pct": -29.78,
+          "tracking_drag_20d_pctp": -7.51,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 26,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2608,37 +2570,36 @@
         "label": "Memory ETF 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 67,
-        "action": "추격 위험",
-        "status": "선별",
-        "reason": "기초 DRAM 5일 +12.1% / 20일 +13.4% · SPY 대비 5일 +9.8%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 119% · 레버리지 20일 추적차 -13.0%p",
+        "score": 56,
+        "action": "반전 확인 대기",
+        "status": "주의",
+        "reason": "기초 DRAM 5일 -1.6% / 20일 +6.3% · SPY 대비 5일 +2.3%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 117% · 레버리지 20일 추적차 -12.3%p",
         "flags": [
-          "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
           "20일 복리/추적 손실 주의"
         ],
-        "price": 5.1503,
-        "day_change_pct": 3.63,
-        "extended_change_pct": -9.33,
+        "price": 5.2,
+        "day_change_pct": 20.09,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 23.75,
-          "etf_20d_pct": 13.83,
-          "underlying_5d_pct": 12.06,
-          "underlying_20d_pct": 13.41,
-          "rs_5d_pctp": 9.84,
-          "rs_20d_pctp": 14.92,
-          "ma20_gap_pct": 11.37,
-          "underlying_vol20_ann_pct": 119.0,
-          "etf_vol20_ann_pct": 227.6,
-          "drawdown_20d_pct": -3.73,
-          "tracking_drag_20d_pctp": -12.99,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 0,
-          "session": "afterhours"
+          "etf_5d_pct": -4.79,
+          "etf_20d_pct": 0.4,
+          "underlying_5d_pct": -1.62,
+          "underlying_20d_pct": 6.34,
+          "rs_5d_pctp": 2.33,
+          "rs_20d_pctp": 11.3,
+          "ma20_gap_pct": 4.53,
+          "underlying_vol20_ann_pct": 116.6,
+          "etf_vol20_ann_pct": 222.6,
+          "drawdown_20d_pct": -15.76,
+          "tracking_drag_20d_pctp": -12.29,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 3,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2675,35 +2636,35 @@
         "label": "SpaceX 2X",
         "sector": "우주/성장",
         "reference": false,
-        "score": 72,
+        "score": 70,
         "action": "추격 위험",
         "status": "선별",
-        "reason": "기초 SPCX 5일 +9.5% / 20일 +6.2% · SPY 대비 5일 +7.3%p · 섹터 55점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 59% · 레버리지 20일 추적차 -4.0%p",
+        "reason": "기초 SPCX 5일 +6.7% / 20일 +3.9% · SPY 대비 5일 +10.6%p · 섹터 55점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 58% · 레버리지 20일 추적차 -4.0%p",
         "flags": [
           "단기 과열",
           "레버리지 변동성 매우 높음"
         ],
-        "price": 8.911,
-        "day_change_pct": 5.83,
-        "extended_change_pct": -1.32,
+        "price": 8.88,
+        "day_change_pct": 2.3,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 19.29,
-          "etf_20d_pct": 8.4,
-          "underlying_5d_pct": 9.47,
-          "underlying_20d_pct": 6.21,
-          "rs_5d_pctp": 7.25,
-          "rs_20d_pctp": 7.72,
-          "ma20_gap_pct": 10.7,
-          "underlying_vol20_ann_pct": 58.7,
-          "etf_vol20_ann_pct": 117.1,
-          "drawdown_20d_pct": 0.0,
-          "tracking_drag_20d_pctp": -4.01,
+          "etf_5d_pct": 13.17,
+          "etf_20d_pct": 3.82,
+          "underlying_5d_pct": 6.69,
+          "underlying_20d_pct": 3.89,
+          "rs_5d_pctp": 10.64,
+          "rs_20d_pctp": 8.84,
+          "ma20_gap_pct": 7.27,
+          "underlying_vol20_ann_pct": 57.7,
+          "etf_vol20_ann_pct": 114.8,
+          "drawdown_20d_pct": -3.0,
+          "tracking_drag_20d_pctp": -3.95,
           "sector_score": 55,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 52,
-          "session": "afterhours"
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 53,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2740,37 +2701,37 @@
         "label": "Micron 2X",
         "sector": "반도체/AI 하드웨어",
         "reference": false,
-        "score": 67,
+        "score": 66,
         "action": "추격 위험",
         "status": "선별",
-        "reason": "기초 MU 5일 +21.1% / 20일 +21.9% · SPY 대비 5일 +18.9%p · 섹터 62점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 127% · 레버리지 20일 추적차 -13.3%p",
+        "reason": "기초 MU 5일 +8.5% / 20일 +12.5% · SPY 대비 5일 +12.4%p · 섹터 48점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 125% · 레버리지 20일 추적차 -13.9%p",
         "flags": [
           "단기 과열",
           "기초 변동성 높음",
           "레버리지 변동성 매우 높음",
           "20일 복리/추적 손실 주의"
         ],
-        "price": 15.2725,
-        "day_change_pct": 0.34,
-        "extended_change_pct": -12.88,
+        "price": 15.1297,
+        "day_change_pct": 14.62,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 45.24,
-          "etf_20d_pct": 30.54,
-          "underlying_5d_pct": 21.14,
-          "underlying_20d_pct": 21.91,
-          "rs_5d_pctp": 18.92,
-          "rs_20d_pctp": 23.43,
-          "ma20_gap_pct": 21.15,
-          "underlying_vol20_ann_pct": 126.9,
-          "etf_vol20_ann_pct": 254.0,
+          "etf_5d_pct": 15.83,
+          "etf_20d_pct": 11.18,
+          "underlying_5d_pct": 8.48,
+          "underlying_20d_pct": 12.54,
+          "rs_5d_pctp": 12.43,
+          "rs_20d_pctp": 17.5,
+          "ma20_gap_pct": 14.22,
+          "underlying_vol20_ann_pct": 125.2,
+          "etf_vol20_ann_pct": 249.9,
           "drawdown_20d_pct": 0.0,
-          "tracking_drag_20d_pctp": -13.29,
-          "sector_score": 62,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
+          "tracking_drag_20d_pctp": -13.91,
+          "sector_score": 48,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
           "risk_control_score": 0,
-          "session": "afterhours"
+          "session": "closed"
         },
         "sources": [
           {
@@ -2807,32 +2768,32 @@
         "label": "Nasdaq-100 2X",
         "sector": "빅테크",
         "reference": false,
-        "score": 66,
-        "action": "소액 접근",
-        "status": "선별",
-        "reason": "기초 QQQ 5일 +5.5% / 20일 +1.2% · SPY 대비 5일 +3.3%p · 섹터 54점 · 시장 레짐 52점 · VIX 환경 71점 · 기초 20일 변동성 45% · 레버리지 20일 추적차 -2.0%p",
+        "score": 52,
+        "action": "관찰",
+        "status": "주의",
+        "reason": "기초 QQQ 5일 -2.3% / 20일 -2.7% · SPY 대비 5일 +1.7%p · 섹터 45점 · 시장 레짐 51점 · VIX 환경 69점 · 기초 20일 변동성 42% · 레버리지 20일 추적차 -1.7%p",
         "flags": [],
-        "price": 73.9969,
-        "day_change_pct": 7.79,
-        "extended_change_pct": -1.05,
+        "price": 73.76,
+        "day_change_pct": 11.64,
+        "extended_change_pct": 0.0,
         "metrics": {
-          "etf_5d_pct": 10.88,
-          "etf_20d_pct": 0.36,
-          "underlying_5d_pct": 5.5,
-          "underlying_20d_pct": 1.19,
-          "rs_5d_pctp": 3.28,
-          "rs_20d_pctp": 2.71,
-          "ma20_gap_pct": 3.2,
-          "underlying_vol20_ann_pct": 44.9,
-          "etf_vol20_ann_pct": 87.4,
-          "drawdown_20d_pct": -2.18,
-          "tracking_drag_20d_pctp": -2.03,
-          "sector_score": 54,
-          "market_regime_score": 52,
-          "vix_risk_on_score": 71,
-          "reversal_score": 60,
-          "risk_control_score": 78,
-          "session": "afterhours"
+          "etf_5d_pct": -4.9,
+          "etf_20d_pct": -7.2,
+          "underlying_5d_pct": -2.26,
+          "underlying_20d_pct": -2.74,
+          "rs_5d_pctp": 1.69,
+          "rs_20d_pctp": 2.21,
+          "ma20_gap_pct": -1.14,
+          "underlying_vol20_ann_pct": 41.9,
+          "etf_vol20_ann_pct": 81.1,
+          "drawdown_20d_pct": -10.2,
+          "tracking_drag_20d_pctp": -1.72,
+          "sector_score": 45,
+          "market_regime_score": 51,
+          "vix_risk_on_score": 69,
+          "reversal_score": 50,
+          "risk_control_score": 81,
+          "session": "closed"
         },
         "sources": [
           {
@@ -2867,63 +2828,17 @@
     "note": "계좌 연동 없이 공개 고정 목록만 계산합니다. 레버리지 ETF는 일일 목표 상품이라 장기 보유 시 기초자산의 단순 배수와 성과가 달라질 수 있습니다."
   },
   "changes": {
-    "improved": [
-      {
-        "name": "반도체/AI 하드웨어",
-        "symbol": "SMH",
-        "from_status": "중립",
-        "to_status": "초기 관심",
-        "delta": 15,
-        "trend": "↑ 빠른 개선",
-        "rank": 1,
-        "rank_change": 2
-      },
-      {
-        "name": "빅테크",
-        "symbol": "QQQM",
-        "from_status": "중립",
-        "to_status": "중립",
-        "delta": 8,
-        "trend": "↑ 빠른 개선",
-        "rank": 3,
-        "rank_change": 1
-      },
-      {
-        "name": "바이오/헬스케어",
-        "symbol": "XBI",
-        "from_status": "중립",
-        "to_status": "중립",
-        "delta": 6,
-        "trend": "↑ 빠른 개선",
-        "rank": 2,
-        "rank_change": -1
-      },
-      {
-        "name": "산업재",
-        "symbol": "XLI",
-        "from_status": "중립",
-        "to_status": "중립",
-        "delta": 6,
-        "trend": "↗ 완만한 개선",
-        "rank": 5,
-        "rank_change": 0
-      },
-      {
-        "name": "금융",
-        "symbol": "XLF",
-        "from_status": "약화",
-        "to_status": "중립",
-        "delta": 5,
-        "trend": "↗ 완만한 개선",
-        "rank": 6,
-        "rank_change": 0
-      }
-    ],
+    "improved": [],
     "worsened": [],
     "unchanged": [
+      "SMH",
+      "XBI",
+      "XLI",
       "XLB",
       "XLE",
+      "XLF",
       "GLD",
+      "QQQM",
       "XLP",
       "VNQ"
     ],
