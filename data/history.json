@@ -38060,15 +38060,15 @@
     "2026-12-21": {
       "regime": {
         "label": "Neutral",
-        "score": 54,
+        "score": 55,
         "guidance": "시장 방향성이 혼재합니다. 섹터별 추세·신뢰도를 함께 확인합니다.",
         "metrics": {
-          "spy_vs_ma50_pct": -1.24,
-          "spy_vs_ma200_pct": -0.32,
-          "trend_score": 54,
-          "breadth_score": 29.4,
-          "environment_score": 54,
-          "vix": 17.92,
+          "spy_vs_ma50_pct": -0.84,
+          "spy_vs_ma200_pct": 0.09,
+          "trend_score": 57,
+          "breadth_score": 27.8,
+          "environment_score": 59,
+          "vix": 17.0,
           "vix_risk_on_score": 82,
           "vix_trend": "빠른 안정 ↓",
           "vix_term_structure": "Contango · 안정",
@@ -38079,8 +38079,8 @@
         {
           "name": "반도체/AI 하드웨어",
           "status": "초기 관심",
-          "score": 68,
-          "raw_score": 68,
+          "score": 69,
+          "raw_score": 70,
           "action": "관찰 · 조정 대기",
           "etfs": [
             "SMH",
@@ -38092,35 +38092,35 @@
             "grade": "A"
           },
           "trend": {
-            "avg3": 68.0,
-            "avg5": 59.2,
-            "delta_3d": -2.0,
-            "peak_drop_5d": -2.0,
+            "avg3": 68.7,
+            "avg5": 59.6,
+            "delta_3d": 0.0,
+            "peak_drop_5d": 0.0,
             "label": "→ 유지",
             "series": [
               43.0,
               49.0,
               70.0,
               66.0,
-              68.0
+              70.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 1,
           "signal_story": "⚪ 오늘 매수 신호 종료 · 관찰 · 조정 대기 전환",
           "factors": {
-            "momentum": 88,
-            "relative_strength": 77,
-            "volume": 50,
-            "breadth": 29,
+            "momentum": 89,
+            "relative_strength": 81,
+            "volume": 54,
+            "breadth": 28,
             "macro": 55
           }
         },
         {
           "name": "바이오/헬스케어",
           "status": "중립",
-          "score": 56,
-          "raw_score": 55,
+          "score": 55,
+          "raw_score": 54,
           "action": "관찰",
           "etfs": [
             "XBI",
@@ -38132,144 +38132,144 @@
             "grade": "B"
           },
           "trend": {
-            "avg3": 56.7,
-            "avg5": 54.4,
-            "delta_3d": -3.0,
-            "peak_drop_5d": -3.0,
+            "avg3": 56.3,
+            "avg5": 54.2,
+            "delta_3d": -4.0,
+            "peak_drop_5d": -4.0,
             "label": "↘ 약화",
             "series": [
               50.0,
               52.0,
               58.0,
               57.0,
-              55.0
+              54.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 11,
           "signal_story": "현재 판단 11일째 유지",
           "factors": {
-            "momentum": 70,
-            "relative_strength": 47,
-            "volume": 57,
-            "breadth": 29,
+            "momentum": 68,
+            "relative_strength": 45,
+            "volume": 63,
+            "breadth": 28,
             "macro": 55
           }
         },
         {
           "name": "산업재",
           "status": "중립",
-          "score": 53,
-          "raw_score": 53,
+          "score": 54,
+          "raw_score": 55,
           "action": "관찰",
           "etfs": [
             "XLI"
           ],
           "rank": 4,
           "confidence": {
-            "score": 72,
+            "score": 71,
             "grade": "B"
           },
           "trend": {
-            "avg3": 52.7,
-            "avg5": 50.2,
-            "delta_3d": 2.0,
-            "peak_drop_5d": -1.0,
-            "label": "→ 유지",
+            "avg3": 53.3,
+            "avg5": 50.6,
+            "delta_3d": 4.0,
+            "peak_drop_5d": 0.0,
+            "label": "↗ 완만한 개선",
             "series": [
               49.0,
               44.0,
               51.0,
               54.0,
-              53.0
+              55.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 12,
           "signal_story": "현재 판단 12일째 유지",
           "factors": {
-            "momentum": 66,
+            "momentum": 68,
             "relative_strength": 43,
-            "volume": 56,
-            "breadth": 29,
+            "volume": 63,
+            "breadth": 28,
             "macro": 60
           }
         },
         {
           "name": "소재/원자재",
           "status": "약화",
-          "score": 41,
-          "raw_score": 41,
+          "score": 42,
+          "raw_score": 42,
           "action": "추가매수 보류",
           "etfs": [
             "XLB"
           ],
           "rank": 8,
           "confidence": {
-            "score": 68,
-            "grade": "B"
+            "score": 64,
+            "grade": "C"
           },
           "trend": {
-            "avg3": 41.0,
-            "avg5": 40.8,
-            "delta_3d": 2.0,
-            "peak_drop_5d": -2.0,
-            "label": "→ 유지",
+            "avg3": 41.3,
+            "avg5": 41.0,
+            "delta_3d": 3.0,
+            "peak_drop_5d": -1.0,
+            "label": "↗ 완만한 개선",
             "series": [
               43.0,
               38.0,
               39.0,
               43.0,
-              41.0
+              42.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 4,
           "signal_story": "현재 판단 4일째 유지",
           "factors": {
-            "momentum": 47,
+            "momentum": 49,
             "relative_strength": 27,
-            "volume": 43,
-            "breadth": 29,
+            "volume": 49,
+            "breadth": 28,
             "macro": 60
           }
         },
         {
           "name": "에너지",
           "status": "중립",
-          "score": 51,
-          "raw_score": 53,
+          "score": 52,
+          "raw_score": 54,
           "action": "관찰",
           "etfs": [
             "XLE"
           ],
           "rank": 6,
           "confidence": {
-            "score": 72,
+            "score": 71,
             "grade": "B"
           },
           "trend": {
-            "avg3": 48.7,
-            "avg5": 44.0,
-            "delta_3d": 14.0,
-            "peak_drop_5d": -1.0,
+            "avg3": 49.0,
+            "avg5": 44.2,
+            "delta_3d": 15.0,
+            "peak_drop_5d": 0.0,
             "label": "↑ 빠른 개선",
             "series": [
               39.0,
               35.0,
               39.0,
               54.0,
-              53.0
+              54.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 2,
           "signal_story": "현재 판단 2일째 유지",
           "factors": {
-            "momentum": 62,
+            "momentum": 64,
             "relative_strength": 40,
-            "volume": 68,
-            "breadth": 29,
+            "volume": 75,
+            "breadth": 28,
             "macro": 60
           }
         },
@@ -38277,46 +38277,46 @@
           "name": "금융",
           "status": "중립",
           "score": 52,
-          "raw_score": 52,
+          "raw_score": 53,
           "action": "관찰",
           "etfs": [
             "XLF"
           ],
           "rank": 5,
           "confidence": {
-            "score": 61,
+            "score": 60,
             "grade": "C"
           },
           "trend": {
-            "avg3": 51.0,
-            "avg5": 47.4,
-            "delta_3d": 4.0,
-            "peak_drop_5d": -1.0,
+            "avg3": 51.3,
+            "avg5": 47.6,
+            "delta_3d": 5.0,
+            "peak_drop_5d": 0.0,
             "label": "↗ 완만한 개선",
             "series": [
               42.0,
               42.0,
               48.0,
               53.0,
-              52.0
+              53.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 3,
           "signal_story": "현재 판단 3일째 유지",
           "factors": {
-            "momentum": 60,
+            "momentum": 61,
             "relative_strength": 36,
-            "volume": 71,
-            "breadth": 29,
+            "volume": 79,
+            "breadth": 28,
             "macro": 60
           }
         },
         {
           "name": "금/금광",
           "status": "약화",
-          "score": 39,
-          "raw_score": 38,
+          "score": 40,
+          "raw_score": 39,
           "action": "추가매수 보류",
           "etfs": [
             "GLD",
@@ -38328,17 +38328,17 @@
             "grade": "B"
           },
           "trend": {
-            "avg3": 41.0,
-            "avg5": 41.6,
-            "delta_3d": -8.0,
-            "peak_drop_5d": -8.0,
-            "label": "↓ 급격한 약화",
+            "avg3": 41.3,
+            "avg5": 41.8,
+            "delta_3d": -7.0,
+            "peak_drop_5d": -7.0,
+            "label": "↘ 약화",
             "series": [
               45.0,
               40.0,
               46.0,
               39.0,
-              38.0
+              39.0
             ]
           },
           "buy_signal_days": 0,
@@ -38346,30 +38346,30 @@
           "signal_story": "현재 판단 4일째 유지",
           "factors": {
             "momentum": 49,
-            "relative_strength": 28,
-            "volume": 25,
-            "breadth": 29,
+            "relative_strength": 27,
+            "volume": 30,
+            "breadth": 28,
             "macro": 55
           }
         },
         {
           "name": "빅테크",
           "status": "초기 관심",
-          "score": 57,
-          "raw_score": 60,
-          "action": "추격주의 · 조정 대기",
+          "score": 58,
+          "raw_score": 62,
+          "action": "소액 진입 검토",
           "etfs": [
             "QQQM"
           ],
           "rank": 2,
           "confidence": {
-            "score": 70,
+            "score": 72,
             "grade": "B"
           },
           "trend": {
-            "avg3": 51.7,
-            "avg5": 49.8,
-            "delta_3d": 23.0,
+            "avg3": 52.3,
+            "avg5": 50.2,
+            "delta_3d": 25.0,
             "peak_drop_5d": 0.0,
             "label": "↑ 빠른 개선",
             "series": [
@@ -38377,17 +38377,17 @@
               46.0,
               37.0,
               58.0,
-              60.0
+              62.0
             ]
           },
-          "buy_signal_days": 0,
+          "buy_signal_days": 1,
           "stage_days": 1,
-          "signal_story": "오늘 판단 변경",
+          "signal_story": "🟡 오늘 신규 관심",
           "factors": {
-            "momentum": 82,
-            "relative_strength": 60,
-            "volume": 41,
-            "breadth": 29,
+            "momentum": 84,
+            "relative_strength": 61,
+            "volume": 46,
+            "breadth": 28,
             "macro": 55
           }
         },
@@ -38423,49 +38423,49 @@
           "stage_days": 4,
           "signal_story": "현재 판단 4일째 유지",
           "factors": {
-            "momentum": 35,
-            "relative_strength": 19,
-            "volume": 28,
-            "breadth": 29,
+            "momentum": 36,
+            "relative_strength": 18,
+            "volume": 35,
+            "breadth": 28,
             "macro": 55
           }
         },
         {
           "name": "리츠",
           "status": "중립",
-          "score": 47,
-          "raw_score": 46,
+          "score": 48,
+          "raw_score": 47,
           "action": "관찰",
           "etfs": [
             "VNQ"
           ],
           "rank": 7,
           "confidence": {
-            "score": 72,
+            "score": 71,
             "grade": "B"
           },
           "trend": {
-            "avg3": 49.7,
-            "avg5": 49.4,
-            "delta_3d": -5.0,
-            "peak_drop_5d": -6.0,
+            "avg3": 50.0,
+            "avg5": 49.6,
+            "delta_3d": -4.0,
+            "peak_drop_5d": -5.0,
             "label": "↘ 약화",
             "series": [
               49.0,
               49.0,
               51.0,
               52.0,
-              46.0
+              47.0
             ]
           },
           "buy_signal_days": 0,
           "stage_days": 17,
           "signal_story": "현재 판단 17일째 유지",
           "factors": {
-            "momentum": 58,
-            "relative_strength": 34,
-            "volume": 51,
-            "breadth": 29,
+            "momentum": 59,
+            "relative_strength": 33,
+            "volume": 60,
+            "breadth": 28,
             "macro": 55
           }
         }
@@ -40210,7 +40210,7 @@
       },
       "results": {
         "return_5d_pct": -3.63,
-        "return_10d_pct": -5.61,
+        "return_10d_pct": -5.56,
         "return_20d_pct": null,
         "max_drawdown_20d_pct": null
       }
@@ -40240,6 +40240,27 @@
         "return_20d_pct": null,
         "max_drawdown_20d_pct": null
       }
+    },
+    {
+      "id": "2026-12-21|빅테크|소액 진입 검토",
+      "date": "2026-12-21",
+      "entry_bar_date": "2026-12-21",
+      "name": "빅테크",
+      "symbol": "QQQM",
+      "action": "소액 진입 검토",
+      "entry_price": 279.6435,
+      "entry_score": 58,
+      "entry_raw_score": 62,
+      "entry_confidence": 72,
+      "regime": "Neutral",
+      "factors": {
+        "momentum": 84,
+        "relative_strength": 61,
+        "volume": 46,
+        "breadth": 28,
+        "macro": 55
+      },
+      "results": {}
     }
   ],
   "alert_state": {
