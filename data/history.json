@@ -39744,7 +39744,7 @@
           ],
           "rank": 9,
           "confidence": {
-            "score": 61,
+            "score": 57,
             "grade": "C"
           },
           "trend": {
@@ -39765,8 +39765,8 @@
           "stage_days": 1,
           "signal_story": "오늘 판단 변경",
           "factors": {
-            "momentum": 45,
-            "relative_strength": 30,
+            "momentum": 46,
+            "relative_strength": 31,
             "volume": 18,
             "breadth": 42,
             "macro": 55
@@ -39805,7 +39805,7 @@
           "stage_days": 2,
           "signal_story": "현재 판단 2일째 유지",
           "factors": {
-            "momentum": 42,
+            "momentum": 43,
             "relative_strength": 31,
             "volume": 30,
             "breadth": 42,
@@ -39823,7 +39823,7 @@
           ],
           "rank": 3,
           "confidence": {
-            "score": 84,
+            "score": 83,
             "grade": "A"
           },
           "trend": {
@@ -39844,7 +39844,7 @@
           "stage_days": 16,
           "signal_story": "현재 판단 16일째 유지",
           "factors": {
-            "momentum": 70,
+            "momentum": 71,
             "relative_strength": 53,
             "volume": 38,
             "breadth": 42,
@@ -39961,8 +39961,8 @@
           "stage_days": 7,
           "signal_story": "현재 판단 7일째 유지",
           "factors": {
-            "momentum": 67,
-            "relative_strength": 49,
+            "momentum": 66,
+            "relative_strength": 48,
             "volume": 36,
             "breadth": 42,
             "macro": 60
@@ -40002,7 +40002,7 @@
           "signal_story": "현재 판단 8일째 유지",
           "factors": {
             "momentum": 45,
-            "relative_strength": 33,
+            "relative_strength": 32,
             "volume": 22,
             "breadth": 42,
             "macro": 55
@@ -40040,8 +40040,8 @@
           "stage_days": 2,
           "signal_story": "현재 판단 2일째 유지",
           "factors": {
-            "momentum": 65,
-            "relative_strength": 50,
+            "momentum": 66,
+            "relative_strength": 51,
             "volume": 31,
             "breadth": 42,
             "macro": 55
@@ -40080,7 +40080,7 @@
           "signal_story": "오늘 판단 변경",
           "factors": {
             "momentum": 57,
-            "relative_strength": 41,
+            "relative_strength": 40,
             "volume": 37,
             "breadth": 42,
             "macro": 55
