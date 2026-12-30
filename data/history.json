@@ -40547,10 +40547,10 @@
         "score": 62,
         "guidance": "시장 방향성이 혼재합니다. 섹터별 추세·신뢰도를 함께 확인합니다.",
         "metrics": {
-          "spy_vs_ma50_pct": 0.08,
-          "spy_vs_ma200_pct": 0.31,
+          "spy_vs_ma50_pct": 0.15,
+          "spy_vs_ma200_pct": 0.38,
           "trend_score": 61,
-          "breadth_score": 49.1,
+          "breadth_score": 49.5,
           "environment_score": 57,
           "vix": 15.55,
           "vix_risk_on_score": 85,
@@ -40564,7 +40564,7 @@
           "name": "반도체/AI 하드웨어",
           "status": "약화",
           "score": 36,
-          "raw_score": 35,
+          "raw_score": 36,
           "action": "추가매수 보류",
           "etfs": [
             "SMH",
@@ -40576,17 +40576,17 @@
             "grade": "D"
           },
           "trend": {
-            "avg3": 36.7,
-            "avg5": 40.8,
-            "delta_3d": -3.0,
-            "peak_drop_5d": -21.0,
-            "label": "↘ 약화",
+            "avg3": 37.0,
+            "avg5": 41.0,
+            "delta_3d": -2.0,
+            "peak_drop_5d": -20.0,
+            "label": "→ 유지",
             "series": [
               56.0,
               38.0,
               38.0,
               37.0,
-              35.0
+              36.0
             ]
           },
           "buy_signal_days": 0,
@@ -40596,37 +40596,37 @@
             "momentum": 37,
             "relative_strength": 32,
             "volume": 12,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 55
           }
         },
         {
           "name": "바이오/헬스케어",
           "status": "약화",
-          "score": 39,
-          "raw_score": 39,
+          "score": 38,
+          "raw_score": 38,
           "action": "추가매수 보류",
           "etfs": [
             "XBI",
             "IBB"
           ],
-          "rank": 8,
+          "rank": 9,
           "confidence": {
             "score": 59,
             "grade": "C"
           },
           "trend": {
-            "avg3": 38.7,
-            "avg5": 40.2,
-            "delta_3d": 0.0,
-            "peak_drop_5d": -7.0,
+            "avg3": 38.3,
+            "avg5": 40.0,
+            "delta_3d": -1.0,
+            "peak_drop_5d": -8.0,
             "label": "→ 유지",
             "series": [
               46.0,
               39.0,
               39.0,
               38.0,
-              39.0
+              38.0
             ]
           },
           "buy_signal_days": 0,
@@ -40636,7 +40636,7 @@
             "momentum": 37,
             "relative_strength": 37,
             "volume": 20,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 55
           }
         },
@@ -40675,7 +40675,7 @@
             "momentum": 58,
             "relative_strength": 53,
             "volume": 25,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 60
           }
         },
@@ -40714,7 +40714,7 @@
             "momentum": 55,
             "relative_strength": 51,
             "volume": 28,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 60
           }
         },
@@ -40753,7 +40753,7 @@
             "momentum": 67,
             "relative_strength": 62,
             "volume": 41,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 60
           }
         },
@@ -40792,7 +40792,7 @@
             "momentum": 57,
             "relative_strength": 52,
             "volume": 20,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 60
           }
         },
@@ -40806,7 +40806,7 @@
             "GLD",
             "GDX"
           ],
-          "rank": 9,
+          "rank": 8,
           "confidence": {
             "score": 53,
             "grade": "C"
@@ -40832,7 +40832,7 @@
             "momentum": 39,
             "relative_strength": 38,
             "volume": 10,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 55
           }
         },
@@ -40871,7 +40871,7 @@
             "momentum": 52,
             "relative_strength": 49,
             "volume": 14,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 55
           }
         },
@@ -40910,7 +40910,7 @@
             "momentum": 60,
             "relative_strength": 53,
             "volume": 20,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 55
           }
         },
@@ -40949,7 +40949,7 @@
             "momentum": 68,
             "relative_strength": 57,
             "volume": 34,
-            "breadth": 49,
+            "breadth": 50,
             "macro": 55
           }
         }
@@ -42719,7 +42719,7 @@
         "macro": 45
       },
       "results": {
-        "return_5d_pct": -1.49,
+        "return_5d_pct": -1.52,
         "return_10d_pct": null,
         "return_20d_pct": null,
         "max_drawdown_20d_pct": null
