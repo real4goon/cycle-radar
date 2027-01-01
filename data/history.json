@@ -41836,7 +41836,7 @@
           "signal_story": "현재 판단 6일째 유지",
           "factors": {
             "momentum": 33,
-            "relative_strength": 37,
+            "relative_strength": 38,
             "volume": 11,
             "breadth": 50,
             "macro": 45
@@ -41884,39 +41884,39 @@
         },
         {
           "name": "산업재",
-          "status": "약화",
-          "score": 42,
-          "raw_score": 39,
-          "action": "추가매수 보류",
+          "status": "중립",
+          "score": 43,
+          "raw_score": 41,
+          "action": "관찰",
           "etfs": [
             "XLI"
           ],
-          "rank": 8,
+          "rank": 7,
           "confidence": {
-            "score": 55,
+            "score": 62,
             "grade": "C"
           },
           "trend": {
-            "avg3": 45.7,
-            "avg5": 48.4,
-            "delta_3d": -10.0,
-            "peak_drop_5d": -15.0,
+            "avg3": 46.3,
+            "avg5": 48.8,
+            "delta_3d": -8.0,
+            "peak_drop_5d": -13.0,
             "label": "↓ 급격한 약화",
             "series": [
               54.0,
               51.0,
               49.0,
               49.0,
-              39.0
+              41.0
             ]
           },
           "buy_signal_days": 0,
-          "stage_days": 1,
-          "signal_story": "오늘 판단 변경",
+          "stage_days": 21,
+          "signal_story": "현재 판단 21일째 유지",
           "factors": {
-            "momentum": 36,
-            "relative_strength": 46,
-            "volume": 5,
+            "momentum": 39,
+            "relative_strength": 48,
+            "volume": 15,
             "breadth": 50,
             "macro": 60
           }
@@ -41953,8 +41953,8 @@
           "stage_days": 8,
           "signal_story": "현재 판단 8일째 유지",
           "factors": {
-            "momentum": 43,
-            "relative_strength": 51,
+            "momentum": 41,
+            "relative_strength": 50,
             "volume": 21,
             "breadth": 50,
             "macro": 60
@@ -41971,7 +41971,7 @@
           ],
           "rank": 1,
           "confidence": {
-            "score": 79,
+            "score": 73,
             "grade": "B"
           },
           "trend": {
@@ -41992,8 +41992,8 @@
           "stage_days": 3,
           "signal_story": "현재 판단 3일째 유지",
           "factors": {
-            "momentum": 57,
-            "relative_strength": 63,
+            "momentum": 56,
+            "relative_strength": 61,
             "volume": 35,
             "breadth": 50,
             "macro": 60
@@ -42032,7 +42032,7 @@
           "signal_story": "현재 판단 12일째 유지",
           "factors": {
             "momentum": 40,
-            "relative_strength": 50,
+            "relative_strength": 49,
             "volume": 12,
             "breadth": 50,
             "macro": 60
@@ -42126,7 +42126,7 @@
           "etfs": [
             "XLP"
           ],
-          "rank": 7,
+          "rank": 8,
           "confidence": {
             "score": 72,
             "grade": "B"
@@ -42149,8 +42149,8 @@
           "stage_days": 6,
           "signal_story": "현재 판단 6일째 유지",
           "factors": {
-            "momentum": 41,
-            "relative_strength": 52,
+            "momentum": 42,
+            "relative_strength": 51,
             "volume": 9,
             "breadth": 50,
             "macro": 55
@@ -42188,7 +42188,7 @@
           "stage_days": 26,
           "signal_story": "현재 판단 26일째 유지",
           "factors": {
-            "momentum": 38,
+            "momentum": 39,
             "relative_strength": 50,
             "volume": 20,
             "breadth": 50,
